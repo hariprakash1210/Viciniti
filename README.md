@@ -19,7 +19,7 @@ updated: 2026-07-14
 
 ## What this folder is
 
-The in-repo home of Viciniti while it moves concept → briefing → design → build. The project number was recycled 2026-07-07 (DEC-13: in records dated earlier, PRJ-02 meant the Graphitease lab, now PRJ-03 v1). Viciniti revives the owner's earlier "Vicinity" idea from the old lab roster. Nothing can be designed or built until the owner answers the founding interview in [BRD.md](BRD.md).
+The in-repo home of Viciniti while it moves concept → briefing → design → build. The project number was recycled 2026-07-07 (DEC-13: in records dated earlier, PRJ-02 meant the Graphitease lab, now PRJ-03 v1). Viciniti revives the owner's earlier "Vicinity" idea from the old lab roster. **Current state (2026-07-14):** past briefing → research → design → build — the **v1 backend is authored, deployed to Xano workspace 'Viciniti' (ID 26), tested (3/3 suites), and live on public HTTP**. Now in **post-build review + launch hardening**. To resume, read [BUILD_LOG.md](BUILD_LOG.md) (newest-first, ends with the LAUNCH CHECKLIST), then [ASSUMPTIONS.md](ASSUMPTIONS.md) (every fork awaiting the owner's verdict) and [BRD.md](BRD.md) (§1a directive + §5 verbatim brief). A few founding-interview slivers remain deferred-not-blocking (pilot geography, the formal PRJ-05 call) — tracked as Q6 in the parent repo.
 
 ## Map
 
