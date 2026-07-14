@@ -1,0 +1,9 @@
+# Secrets & local-only files (DEC-05: no credentials in the repo — ever)
+.env
+.env.*
+*.credentials.*
+credentials.yaml
+
+# OS noise
+.DS_Store
+Thumbs.db
