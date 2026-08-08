@@ -8,7 +8,32 @@ related: [README.md, BRD.md]
 updated: 2026-07-14
 ---
 
-# Viciniti — build log
+# LOG — 2 · Product
+
+> **📄 Purpose** — Append-only record of every working session and every change to this workspace. Newest first.
+> **✅ What goes here** — date · what happened · by whom; session narrative where it helps.
+> **🚫 What does NOT go here** — what shipped and when → [logs/releases.md](logs/releases.md); whether it actually works → [delivery/verification_status.md](delivery/verification_status.md); repo-structural changes → [../CHANGELOG.md](../CHANGELOG.md); product intent → [PRODUCT.md](PRODUCT.md).
+> **🔗 Related** — [PRODUCT.md](PRODUCT.md) · [logs/releases.md](logs/releases.md) · [playbooks/xano_deploy.md](playbooks/xano_deploy.md) · [../CHANGELOG.md](../CHANGELOG.md)
+> **📌 Source of truth** — canonical for this department's work history; append-only, never rewritten (guardrail 4).
+> **🗓️ Last reviewed** — 2026-08-08
+
+*This file was `BUILD_LOG.md` at the repository root until 2026-08-08, when the Business OS structure
+was adopted. **Every entry below is unchanged.** References inside them to old paths — `backend/xano/`,
+`BRD.md`, `ASSUMPTIONS.md` — were true when written; the map from old to new is in [../CHANGELOG.md](../CHANGELOG.md).*
+
+## 2026-08-08 — Business OS adoption + the front end begins
+
+Two pieces of work. **(1) Front end:** a complete API contract was compiled from the backend source
+into [delivery/architecture/FRONTEND_BRIEF.md](delivery/architecture/FRONTEND_BRIEF.md) — every
+endpoint, input and **response shape**, the last of these read out of the `.xs` files because Xano's
+published schema declares every response as an empty object. Draftbit app `baf77054fa` was configured
+and generated a first version. **(2) Structure:** this repository was restructured into the Business
+OS template `v3.0`, in place. `backend/xano/` moved to `delivery/backend/xano/` — **proven inert by
+two dry-runs producing byte-identical output** (`DEC-2`). Full detail in [../CHANGELOG.md](../CHANGELOG.md).
+
+**Found along the way, and more important than either:** the live backend has **no localities**, so
+no user can complete signup. Verified by calling the live endpoint. Recorded in
+[delivery/verification_status.md](delivery/verification_status.md) as blocker B-1.
 
 ## 2026-07-14 — Continuity / preservation pass (Central_governance wrap-up session)
 
@@ -50,12 +75,8 @@ Both research agents returned (Nextdoor mechanics; India landscape/DPDP/verifica
 
 **Directive (BRD §1a):** owner ordered the FULL BACKEND build now — Nextdoor-inspired but India-tailored via research (internet allowed), launch strategy deferred, every assumption/option-fork logged for post-build joint review. Session scaffolding: BRD updated (status → BUILD AUTHORIZED; Q3 settled by directive; Q6 backend=Xano; Q7 parallel/no DEC-10 change), **ASSUMPTIONS.md** register created (ASM-001…004 seeded: sandbox-first, DEC-14 deferred to wrap-up, Essential-plan fallbacks, DEC-10 untouched), README map/house rules updated (connection block, new files: ASSUMPTIONS/RESEARCH/DESIGN/backend tree). Two research agents dispatched (Nextdoor mechanics; India landscape/DPDP/verification). Next: research synthesis → capability preflight → DESIGN.md → .xs build → sandbox + workflow tests.
 
-> **📄 Purpose** — The folder's tracking surface (DEC-16 kit): one dated entry per working session/change, newest first.
-> **✅ What goes here** — date · what happened · by whom; session narrative when useful.
-> **🚫 What does NOT go here** — project status roll-up → the [registry row](../project_registry.md); repo-structural changes → the parent [CHANGELOG](../../CHANGELOG.md).
-> **🔗 Related** — [README.md](README.md) · [BRD.md](BRD.md)
-> **📌 Source of truth** — canonical for this folder's work history.
-> **🗓️ Last reviewed** — 2026-07-14
+*(The Purpose Box for this file is at the top, where SCHEMA.md requires it. It used to sit here,
+below the entries — moved 2026-08-08 during the Business OS adoption. No entry was altered.)*
 
 ## 2026-07-14 — Founding interview session 1: prior-agent brief landed
 

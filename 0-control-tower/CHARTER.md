@@ -1,0 +1,91 @@
+# CHARTER
+
+> **📄 Purpose** — The single statement of what this venture is trying to do right now.
+> **✅ What goes here** — the founding idea kept verbatim, vision, target user, problem, current focus, what we are not doing, what success looks like.
+> **🚫 What does NOT go here** — beliefs → [BELIEFS.md](BELIEFS.md); what is parked → [registers/priorities.md](registers/priorities.md).
+> **🔗 Related** — [BELIEFS.md](BELIEFS.md) · [../2-product/PRODUCT.md](../2-product/PRODUCT.md) · [../legacy/BRD.md](../legacy/BRD.md) (the original founding brief this was drawn from)
+> **📌 Source of truth** — canonical for the current focus.
+> **🗓️ Last reviewed** — 2026-08-08
+
+## The founding idea — kept verbatim, never edited
+
+> **"A trusted digital network connecting residents, neighbourhoods and nearby service providers."**
+>
+> Recorded: 2026-07-14 (concept named 2026-07-07). The founder's own words, from the brief he
+> supplied at [legacy/BRD.md](../legacy/BRD.md) §5.
+
+This sentence is **not evidence and not a belief**. It is the hope that everything else in this
+venture exists to test. It never gets rewritten — the beliefs in [BELIEFS.md](BELIEFS.md) carry the
+burden of being true, and the idea is only as strong as its weakest necessary belief.
+
+**What was done with it:** broken into separate guesses that can each be true or false on their own
+→ [BELIEFS.md](BELIEFS.md). The seventeen requirements it produced → [../2-product/PRODUCT.md](../2-product/PRODUCT.md).
+
+## Vision
+
+An **India-first hyperlocal community platform**, Nextdoor-inspired but not a copy. A digital space
+where people living in the same locality can share neighbourhood updates, ask for help and
+recommendations, report local issues (safety, road closures, water), discover events and groups, buy
+and sell locally, and find and review trusted local businesses and independent professionals.
+
+**The differentiator is trust.** Verified residents get full participation — post, comment,
+recommend, review. Unverified users browse only. Providers are verified on their own track. Reviews
+therefore carry credibility, because they come from identifiable local people.
+
+The founder's stronger framing: *"a verified hyperlocal trust network where communities exchange
+information and discover independent local professionals — adapted to how Indian towns and cities
+actually function."*
+
+## Target user (whom we serve now — not eventually)
+
+Two sides, both needed from day one in any pilot geography:
+
+- **Residents** of a defined locality in India, on a phone, overwhelmingly Android
+- **Independent local service providers** — the ~20 seeded categories: maid/cook, driver, plumber,
+  electrician, carpenter, tutor, and so on — who operate under their own name and brand
+
+**Not yet decided: which specific city or neighbourhood pilots first, and the shape of the first
+cohort.** Open since the founding interview. → [INBOX.md](../INBOX.md)
+
+## Problem
+
+**For residents:** the locality level of Indian life has no digital home. The founder's own trust
+spectrum, recorded 2026-07-14, names the gap precisely — family WhatsApp carries near-total trust,
+society interest groups somewhat less, society apps like MyGate less again, and then there is an
+**empty level**: the street, nagar or sector. Above that sit town, city and metro, where trust is
+thin. That empty level is where daily needs are actually met, and nothing serves it.
+
+**For providers:** discovery today means Justdial-style listings and commission marketplaces. An
+independent professional has no way to be found by nearby residents and judged on real local
+reputation without surrendering their identity or a percentage of every job.
+
+## Current focus (exactly one)
+
+> ⚠️ **Proposed, awaiting the founder's confirmation.**
+>
+> *Does the trust ladder actually work — will residents of one locality verify themselves and vouch
+> for each other in high enough numbers to make reviews credible?*
+>
+> Everything the product bets on hangs off this. If neighbours will not vouch, the review layer has
+> no foundation and the provider directory is just another listings site.
+
+Whether this is the right single question is the founder's call, not the agent's. Until he confirms
+it, treat it as a draft. → [INBOX.md](../INBOX.md)
+
+## Not doing now
+
+Explicitly out of the first version, each one a recorded choice rather than an oversight:
+
+- **ServicePilot-depth business tools** — customer records, accounting, reminders, availability
+  calendars. Held pending the converge-or-separate decision against PRJ-05.
+- **Payment gateway integration** — and no commission on any transaction, anywhere, ever. That is a
+  positioning commitment, not a phase.
+- **Push notification infrastructure**, realtime channels, AI moderation and AI answers
+- **News or agency accounts**, a help map, multi-locality membership, polygon boundaries, an ads system
+- **Providers posting into resident feeds** — deliberate. A clean feed is the differentiation.
+
+## Success looks like
+
+> ⚠️ **Not recorded.** The founder has not defined this, and it is not something an agent may invent
+> (guardrail 5). It is the single most useful thing missing from this file — without it,
+> `4-learning/` has nothing to measure against. → [INBOX.md](../INBOX.md)

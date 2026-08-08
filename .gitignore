@@ -7,3 +7,11 @@ credentials.yaml
 # OS noise
 .DS_Store
 Thumbs.db
+
+# Screenshots and scratch images dropped into the repo while working
+Screenshot*.png
+*.screenshot.png
+
+# Machine-local bookkeeping from tools/sheets_sync.py
+.sheets_sync_state.json
+.sheets_sync.log

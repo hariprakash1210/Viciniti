@@ -12,7 +12,8 @@ updated: 2026-07-14
 
 > **📄 Purpose** — The buildable architecture for BRD §3, shaped by RESEARCH.md and the PRJ-04 library. If a session dies mid-build, this file + `backend/xano/` + BUILD_LOG carry everything needed to continue.
 > **✅ What goes here** — capability decisions, data model, API surface, jobs, tests, deploy plan.
-> **🚫 What does NOT go here** — requirements → [BRD.md](BRD.md) §3; evidence → [RESEARCH.md](RESEARCH.md); judgment-call log → [ASSUMPTIONS.md](ASSUMPTIONS.md).
+> **🚫 What does NOT go here** — requirements → [PRODUCT.md](../../PRODUCT.md) (FEAT-1…FEAT-17, drawn from the original brief at [legacy/BRD.md](../../../legacy/BRD.md) §3); evidence → [RESEARCH.md](../../../1-insights/sources/RESEARCH.md); judgment-call log → [assumptions.md](../../../5-backbone/assumptions.md).
+> **🔗 Related** — [FRONTEND_BRIEF.md](FRONTEND_BRIEF.md) · [../backend/xano/](../backend/xano/) · [../../playbooks/xano_deploy.md](../../playbooks/xano_deploy.md) · [../../registers/environments.md](../../registers/environments.md)
 > **📌 Source of truth** — canonical for the v1 architecture; the `.xs` tree is the implementation.
 > **🗓️ Last reviewed** — 2026-07-14
 

@@ -12,8 +12,13 @@ updated: 2026-07-14
 
 > **📄 Purpose** — The evidence base behind DESIGN.md. Two agent reports (Nextdoor product mechanics; India hyperlocal landscape) distilled to what changes design decisions. Citations kept for the load-bearing claims.
 > **✅ What goes here** — findings + the design directives they imply.
-> **🚫 What does NOT go here** — the decisions themselves → [DESIGN.md](DESIGN.md) + [ASSUMPTIONS.md](ASSUMPTIONS.md); owner intent → [BRD.md](BRD.md).
-> **🔗 Related** — [BRD.md](BRD.md) · [DESIGN.md](DESIGN.md) · [ASSUMPTIONS.md](ASSUMPTIONS.md)
+> **🚫 What does NOT go here** — the decisions themselves → [DESIGN.md](../../2-product/delivery/architecture/DESIGN.md) + [assumptions.md](../../5-backbone/assumptions.md); founder intent → [CHARTER.md](../../0-control-tower/CHARTER.md).
+> **🔗 Related** — [CHARTER.md](../../0-control-tower/CHARTER.md) · [BELIEFS.md](../../0-control-tower/BELIEFS.md) · [DESIGN.md](../../2-product/delivery/architecture/DESIGN.md) · [assumptions.md](../../5-backbone/assumptions.md) · [../INSIGHTS.md](../INSIGHTS.md)
+
+> ⏸ **This is raw source material, not yet converted into insight records.** Its findings still need
+> to become numbered `CI-##` entries in [../INSIGHTS.md](../INSIGHTS.md). That work is blocked on one
+> question the founder has not answered: were the ten design directives *findings* or *bets*? See
+> [../../INBOX.md](../../INBOX.md).
 > **📌 Source of truth** — for research findings only; sources cited inline (fetched 2026-07-14; UNVERIFIED flags preserved).
 > **🗓️ Last reviewed** — 2026-07-14
 

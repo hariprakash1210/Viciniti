@@ -12,8 +12,14 @@ updated: 2026-07-14
 
 > **📄 Purpose** — The owner-mandated register (BRD §1a): every assumption made and every option-fork picked during the research/design/build of the Viciniti backend. **Nothing here is settled** — each row awaits the owner's verdict in the post-build review.
 > **✅ What goes here** — one row per assumption/fork: what was decided, the options considered, why this one, impact, and the owner's verdict (empty until review).
-> **🚫 What does NOT go here** — settled owner decisions → [BRD.md](BRD.md) §1/§2; architecture detail → [DESIGN.md](DESIGN.md); session narrative → [BUILD_LOG.md](BUILD_LOG.md).
-> **🔗 Related** — [BRD.md](BRD.md) · [DESIGN.md](DESIGN.md) · [BUILD_LOG.md](BUILD_LOG.md)
+> **🚫 What does NOT go here** — settled decisions → [DECISION-LOG.md](DECISION-LOG.md); a supported belief → [../0-control-tower/BELIEFS.md](../0-control-tower/BELIEFS.md); architecture detail → [DESIGN.md](../2-product/delivery/architecture/DESIGN.md); session narrative → [../2-product/LOG.md](../2-product/LOG.md).
+> **🔗 Related** — [DECISION-LOG.md](DECISION-LOG.md) · [../0-control-tower/BELIEFS.md](../0-control-tower/BELIEFS.md) · [../2-product/PRODUCT.md](../2-product/PRODUCT.md) · [../legacy/BRD.md](../legacy/BRD.md) · [../2-product/delivery/architecture/DESIGN.md](../2-product/delivery/architecture/DESIGN.md)
+
+> ⏸ **All 47 verdict columns are still empty.** This register was built on the founder's own
+> instruction so that he and an agent could go through every row together after the build. That
+> review has not happened and is parked until the front end is finished — see
+> [../0-control-tower/registers/priorities.md](../0-control-tower/registers/priorities.md). It is the
+> largest single block of founder-only work in this repository.
 > **📌 Source of truth** — canonical for the agent's assumption trail; owner owns the Verdict column.
 > **🗓️ Last reviewed** — 2026-07-14
 
