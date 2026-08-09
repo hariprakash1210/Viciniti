@@ -14,13 +14,26 @@
 > **P10 is the engine.** Most of the others describe *what* Viciniti is. P10 says *why it should
 > work at all* — and if it is wrong, several of the rest fall with it. Read it first.
 
-> ⚠️ **Read this before reading the register.** Every belief below is `unverified`, and the v1 backend
-> was **already built on them** — see `DEC-1` in [../5-backbone/DECISION-LOG.md](../5-backbone/DECISION-LOG.md)
-> (the decision recording that the whole v1 feature set is provisional). Not one of these has been put
-> to a real resident or a real provider. That is the honest position, and correcting it is what the
-> review after the front-end build is for.
+> ⚠️ **Read this before reading the register.**
 >
-> These were drawn from the founder's own words in [../legacy/BRD.md](../legacy/BRD.md) §2 and §5.
+> The v1 backend was **already built on these beliefs** — see `DEC-1` in
+> [../5-backbone/DECISION-LOG.md](../5-backbone/DECISION-LOG.md) (the decision recording that the
+> whole v1 feature set is provisional). Eight of them were drawn from the founder's own words in
+> [../legacy/BRD.md](../legacy/BRD.md); **P10 came from him directly in conversation and had never
+> been written down anywhere.**
+>
+> **A desk-research pass ran on 2026-08-09** ([registers/research_runs.md](../1-insights/registers/research_runs.md)
+> RR-2) and attached evidence to most of them — findings `CI-1`…`CI-22` in
+> [../1-insights/INSIGHTS.md](../1-insights/INSIGHTS.md). Several moved from `founder intuition` to
+> `desk research`, and two had their mechanism changed by what it found.
+>
+> **But nothing here has reached `user said` or `user did`.** Not one resident and not one provider
+> has been asked anything. Every piece of evidence below is about **other people, elsewhere** — the
+> closest available analogues, and no substitute for the real thing.
+>
+> **What the research changed most:** the mechanism in P10. Verification injects *identity*; the
+> evidence says what actually moves sharing is *closeness*. The product consequences are in
+> [../2-product/discovery/README.md](../2-product/discovery/README.md).
 
 ## Belief register
 
@@ -30,13 +43,20 @@ Belief: Verification is the thing people actually want from a neighbourhood app 
         will complete a verification step to get in.
 Why it matters: The entire product rests on it. If people will not verify, there is no trust ladder,
         reviews carry no more weight than Justdial's, and the differentiation disappears.
-Status: unverified
-Evidence strength: founder intuition
-Supporting evidence: —
-Contradicting evidence: —
-Cheapest way to test: Ask 15 residents of one locality to complete a phone-plus-vouch signup with no
-        product behind it, and count how many finish.
-Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
+Status: LARGELY SUPPORTED — but it was the wrong question
+Evidence strength: desk research
+Supporting evidence: **CI-1** — Nextdoor has **105 million verified neighbours**. People demonstrably
+        will complete a verification step, at enormous scale. The friction is survivable.
+Contradicting evidence: — (nothing contradicts the act of verifying itself)
+⚠️ **The same finding undermines what this belief was standing in for.** Of those 105 million verified
+        people, only **21 million are weekly active** — four in five do not show up in a given week.
+        **Verifying and returning are different problems**, and Viciniti has designed only for the
+        first. Also **CI-19**: every signup field past the second costs 8–10 percentage points, so
+        path length still matters even though the barrier is survivable.
+Cheapest way to test: largely answered by CI-1. The live question is no longer "will they verify?" but
+        "having verified, why would they open it again next Tuesday?" — which is P10 and CI-16.
+Last changed: 2026-08-09 — moved from `founder intuition` to `desk research`. The belief is close to
+        settled, and the finding that settled it exposed a larger gap sitting behind it.
 ```
 
 ```
@@ -47,14 +67,23 @@ Belief: A locality is THE SMALLEST AREA THAT CONTAINS ENOUGH DAILY-NEED BUSINESS
 Why it matters: It decides what a locality IS, and therefore what every feed, every listing and every
         provider service area is scoped to. Too small and the feed is empty; too large and it stops
         feeling local. It is the unit the whole product is built on.
-Status: unverified
-Evidence strength: founder intuition
-Supporting evidence: — (the trust-spectrum walkthrough of 2026-07-14 is reasoning, not evidence)
-Contradicting evidence: —
+Status: SUPPORTED, and it now has a number
+Evidence strength: desk research
+Supporting evidence: **CI-13** — two unrelated fields converge on the same unit. Indian kirana retail:
+        a daily-needs catchment is **500–1,000 families within a 1–2 km walking radius**, and its
+        stated value is *"not price but proximity and familiarity"*. Nextdoor, independently: minimum
+        10 households to launch, **works best at 100–1,000 neighbours**. Retail economics and social
+        network dynamics agreeing is a strong signal. **CI-14** — MyGate's 4M+ households confirm the
+        society level is a real, occupied unit distinct from this one.
+Contradicting evidence: **CI-9** — ⚠️ Google's stated reason for shutting Neighbourly was that
+        *"urban migration, short-term leasing and busy lives had changed the dynamic of local
+        communities"* — i.e. Google concluded the Indian locality bond had weakened, which is the
+        opposite of this belief's premise. That is Google's interpretation of a failure, not a
+        measurement, but it is the most direct challenge on record.
 Cheapest way to test: Ask 20 residents to describe the boundary of "my area" unprompted, WITHOUT
-        offering them options. Then check whether their answers match what the test predicts for that
-        place. If people describe something much smaller or much larger than "where I do my daily
-        errands", the test is wrong.
+        offering options — then check the answer against the 500–1,000 households / 1–2 km prediction.
+        **The test is now falsifiable in a way it was not yesterday**, because there is a number to
+        miss.
 Last changed: 2026-08-09 — REVISED by the founder. Previously stated as a fixed list of levels
         ("street, nagar or sector"). He corrected it: the target also includes towns, and includes
         cities and metros once divided into zones where real business activity happens at scale. So
@@ -69,16 +98,27 @@ Belief: Structured utility — recommendations, help requests, safety reports, c
         a neighbourhood app, whereas open-ended conversation does not.
 Why it matters: It shapes the whole product surface. The feed is typed rather than free-form because
         of this belief; if it is wrong, the app is needlessly rigid.
-Status: unverified
+Status: SUPPORTED on what drives returns — CONTESTED on whether structure is the answer
 Evidence strength: desk research
-Supporting evidence: [../1-insights/sources/RESEARCH.md](../1-insights/sources/RESEARCH.md) — Google
-        Neighbourly's failure on polite Q&A; Nextdoor's own 2025 pivot toward utility; recommendations
-        being roughly 30% of Nextdoor posts. ⚠️ Not yet written up as CI-## insight records.
-Contradicting evidence: — (WhatsApp groups are open-ended and thrive, which cuts the other way and
-        has not been reconciled)
+Supporting evidence: **CI-16** — Nextdoor's highest-engagement content is **lost & found, free or
+        for-sale items, and urgent safety and weather alerts**. *"People use Nextdoor when they need a
+        quick reply on a lost pet, contractor, school or traffic issue."* The return trigger is urgency
+        plus practical need, not conversation. **CI-11** — Indian society WhatsApp groups are widely
+        described as toxic and **cluttered**, with information hard to find; clutter is the complaint,
+        so structure is the answer to a real pain. **CI-8** — recommendations drive 79% of neighbours
+        to visit or use a business.
+Contradicting evidence: ⚠️ **CI-10** — **Meta shut Facebook Neighborhoods after about a year and
+        concluded Facebook *Groups* did the job better.** The company with the most behavioural data
+        on earth ran this exact experiment and chose the general-purpose open tool over the
+        purpose-built one. ⚠️ Separately, 58% of active Nextdoor users report posting about politics
+        somewhat frequently — conversation appears whether or not it is designed for.
+        ⚠️ WhatsApp groups are open-ended and thrive.
 Cheapest way to test: Watch what people actually post in the pilot's first month against the typed
-        categories, and count how much wants to be a conversation instead.
-Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
+        categories, and count how much wants to be a conversation instead. **CI-11 suggests the honest
+        framing is not "structure beats conversation" but "structured conversation beats cluttered
+        conversation."**
+Last changed: 2026-08-09 — supporting and contradicting evidence added from the desk research pass.
+        The belief survives but in a narrower form than written.
 ```
 
 ```
@@ -87,13 +127,28 @@ Belief: Independent local providers will pay a subscription for discovery and re
         rather do that than surrender a commission per job.
 Why it matters: It is the entire revenue model. Anti-commission is a positioning commitment, so if
         subscriptions do not sell there is no fallback already designed.
-Status: unverified
-Evidence strength: founder intuition
-Supporting evidence: —
-Contradicting evidence: —
-Cheapest way to test: Offer a paid listing to 10 providers before the directory has any residents in
-        it, and see how many say yes and at what price.
-Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
+Status: STRONGLY SUPPORTED — the best-evidenced belief in the venture
+Evidence strength: desk research
+Supporting evidence: **CI-4** — Indian providers already pay for discovery, at published prices:
+        Justdial **₹6,000–50,000/year**, Sulekha **₹10,000–40,000** plus up to 12% commission plus
+        pay-per-lead, and Urban Company partners pay around **₹50,000** in total fees *including a
+        monthly subscription for a guaranteed job quota*. **CI-5** — Urban Company's workforce
+        protested nationwide against commissions and forced the cap down from 35% to 25%, so the
+        anti-commission position is a wedge against a real, felt grievance. **CI-7** — word of mouth
+        already dominates service discovery in India, so the demand side exists. **CI-8** —
+        recommendations influenced 79% of Nextdoor neighbours to visit or use a business.
+Contradicting evidence: ⚠️ **CI-1** — Nextdoor itself, the category leader, is only marginally
+        profitable after 14 years and monetises through advertising rather than provider
+        subscriptions. Willingness to pay existing in the market is not the same as this product
+        capturing it.
+⚠️ **BLOCKED FROM TESTING.** BUG-1: a paid subscription currently buys a provider **nothing** — the
+        directory never reads the subscription field. Any test run today measures willingness to pay
+        for a badge. **Decide what a plan buys before testing this** (see `2-product/discovery/`, B2).
+Cheapest way to test: once B2 is decided — offer the paid plan to 10 providers before the directory
+        has any residents in it, and see how many say yes and at what price. The market price band
+        from CI-4 gives a real anchor to test against.
+Last changed: 2026-08-09 — moved from `founder intuition` to `desk research`; strongest support in the
+        set, and a blocker on testing it identified.
 ```
 
 ```
@@ -102,14 +157,23 @@ Belief: Reviews written by identifiable neighbours are worth materially more tha
         and are the durable moat.
 Why it matters: Reviews are gated behind the vouched tier because of this. The gate costs volume; if
         the belief is wrong, the gate is pure friction.
-Status: unverified
+Status: STRONGLY SUPPORTED — the gap it addresses is measured
 Evidence strength: desk research
-Supporting evidence: [../1-insights/sources/RESEARCH.md](../1-insights/sources/RESEARCH.md) — the
-        fake-review economics of open platforms. ⚠️ Not yet written up as CI-## insight records.
-Contradicting evidence: —
+Supporting evidence: **CI-6** — India has a quantified trust deficit in online reviews: **68%** have
+        met fake reviews, **56%** do not trust written reviews, **65%** do not trust star ratings —
+        **and over 90% still read them before buying.** People need reviews and disbelieve the ones
+        they have. **CI-7** — the existing trusted mechanism is already asking a neighbour, so this
+        digitises a behaviour rather than inventing one. **CI-8** — 79% of Nextdoor neighbours were
+        influenced by a recommendation to visit or use a business, and Nextdoor ranks #1 for local
+        recommendations above general directories.
+Contradicting evidence: — (nothing found contradicting it)
+Design consequence, from CI-6: **make identifiability louder than the star rating.** *"Priya · Indira
+        Nagar · verified resident · 3 years here"* is the product; the stars are commodity. The
+        current front end reverses that emphasis.
 Cheapest way to test: Show the same provider twice to 20 residents — once with anonymous reviews, once
         with named neighbour reviews — and ask which they would call.
-Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
+Last changed: 2026-08-09 — moved from `founder intuition` to `desk research`; strongly supported, with
+        a concrete design consequence attached.
 ```
 
 ```
@@ -138,10 +202,19 @@ Why it matters: It rules out the easiest possible go-to-market — one society a
         enough daily-need businesses, enough active people — and is still ruled out here, purely
         because a competitor already occupies it. A competitive judgement is not a community-design
         judgement, so it is tested separately.
-Status: unverified
-Evidence strength: founder intuition
-Supporting evidence: —
-Contradicting evidence: —
+Status: SUPPORTED — with a qualification that changes who the competitor is
+Evidence strength: desk research
+Supporting evidence: **CI-14** — MyGate serves **4 million+ households**, holds 35–40% of the
+        organised gated-community market, covers roughly **60% of high-end complexes in Bangalore,
+        Mumbai and Pune**, and grew revenue 35% to ~₹100 crore in FY2024. NoBrokerHood is in 15,000+
+        societies. The level is genuinely occupied by a funded, entrenched, growing incumbent.
+Contradicting evidence: — but see the qualification, which matters more than a contradiction would.
+🔁 **THE QUALIFICATION.** CI-14 also shows **MyGate occupies that level as an operations tool** —
+        gate, visitors, payments, staff — not as a community. And CI-11 shows the neighbourly
+        conversation still happens **on WhatsApp, even inside MyGate societies.** So the level is
+        taken for *operations* and wide open for *conversation*. **The competitor for the gate is
+        MyGate; the competitor for the conversation is WhatsApp — and they are not the same fight.**
+        This venture has been treating them as one. See `2-product/discovery/` item C2.
 Cheapest way to test: Seed one street-or-sector-level locality and one single large society in
         parallel, and compare how fast each reaches a feed that does not feel empty. Separately, ask
         10 residents of a MyGate-enabled society whether they would want a second app at all.
@@ -183,10 +256,31 @@ Why it matters: This is the engine under the whole product. Verification, the tr
         gated reviews and barring providers from the feed all exist to serve it. If trust does not
         move the dial, Viciniti is a well-built directory with an expensive signup step, and P1, P5
         and P9 largely fall with it.
-Status: unverified
-Evidence strength: founder intuition
-Supporting evidence: —
-Contradicting evidence: —
+Status: GOAL SUPPORTED — MECHANISM REDIRECTED
+Evidence strength: desk research
+Supporting evidence: **CI-2 — the single most useful finding of the research pass.** Peer-reviewed
+        work on self-disclosure (n = 1,270) found that **imagined audience *closeness* is positively
+        related to disclosure intimacy, while audience *size*, diversity and specificity are
+        unassociated with it.** Two consequences: (i) **objection (b) below is empirically weak** — a
+        neighbourhood of 800 is not doomed to general talk by its size alone, which removes a serious
+        threat to this belief; (ii) **the lever is felt closeness, not verification.**
+Contradicting evidence: ⚠️ **CI-1** — Nextdoor has 105 million verified neighbours and only 21 million
+        weekly active. **Verification at enormous scale did not produce engagement.**
+        ⚠️ **CI-3** — Nextdoor's real-name-and-address policy **did not stop racial profiling**; a
+        *design* change did, cutting it 75%. Verified identity did not produce good behaviour.
+        ⚠️ **CI-9** — Google shut Neighbourly after ~10 million Indian downloads, concluding local
+        community bonds had weakened. The closest precedent to this belief, in this country, failed.
+        ⚠️ **CI-20** — in non-metro India *"trust is built through language"*, and vernacular platforms
+        see 35% higher engagement. If trust is the product, an English-only front end works against
+        the mechanism.
+
+🔁 **THE MECHANISM THIS BELIEF NAMES MUST CHANGE.** The belief says *verification* injects trust. The
+        evidence says verification injects **identity**, which is not the same thing and does not move
+        the dial by itself (CI-1, CI-3). What moves disclosure is **perceived closeness** (CI-2).
+        **So the product must manufacture closeness, not merely confirm identity** — proximity
+        ("2 streets away"), tenure ("living here 4 years"), commonality ("also in Morning Walkers"),
+        familiarity through repetition. Every one of those fields already exists in the backend and
+        none is shown. See `2-product/discovery/` item A3 — **the highest-leverage change available.**
 
 ⚠️ **THE THRESHOLD MUST BE SET BEFORE ANY RESEARCH — and only the founder can set it.**
         The cultural-ceiling clause is true AND it is an escape hatch. If a pilot community moves
@@ -235,11 +329,19 @@ Belief: People will reject an unrestricted anonymous feed, and the restriction i
         rather than off-putting.
 Why it matters: Every gate in the product — verification, tiers, providers barred from the feed —
         assumes restriction reads as safety, not as friction.
-Status: unverified
-Evidence strength: founder intuition
-Supporting evidence: —
-Contradicting evidence: —
-Cheapest way to test: In signup, measure drop-off at the verification step. High drop-off says the
-        restriction is being read as friction.
+Status: PARTIALLY SUPPORTED — people accept the restriction; it just does not do the work
+Evidence strength: desk research
+Supporting evidence: **CI-1** — 105 million people completed Nextdoor's verification, so restriction
+        is clearly not fatal to adoption. **CI-6** — 56–65% of Indians distrust reviews and ratings,
+        so appetite for something more trustworthy is real. **CI-12** — India's WhatsApp
+        misinformation deaths give restriction a much stronger justification here than in the US.
+Contradicting evidence: ⚠️ **CI-3** — restriction and real names **did not** produce good behaviour on
+        Nextdoor; racial profiling persisted until a *design* intervention fixed it. ⚠️ **CI-1** —
+        accepting the restriction did not translate into using the product.
+🔁 **Refinement, from CI-3:** the useful version of this belief is not "restriction is attractive" but
+        **"friction placed at the right moment improves behaviour"** — Nextdoor's slow-down raised
+        abandoned harmful posts by 50%, and that was the win. See `2-product/discovery/` item A5.
+Cheapest way to test: In signup, measure drop-off at the verification step. Separately, and more
+        usefully, measure **abandoned safety posts** — a rising number is a good sign, not a leak.
 Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
 ```
