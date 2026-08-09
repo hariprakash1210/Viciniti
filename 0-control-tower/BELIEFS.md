@@ -9,7 +9,10 @@
 
 **Belief format:** see [../templates/belief.md](../templates/belief.md).
 **Evidence strength scale:** `founder intuition` → `desk research` → `user said` → `user did` → `measured at scale`. Only `user did` and above justifies building.
-**Next free label:** P10.
+**Next free label:** P11.
+
+> **P10 is the engine.** Most of the others describe *what* Viciniti is. P10 says *why it should
+> work at all* — and if it is wrong, several of the rest fall with it. Read it first.
 
 > ⚠️ **Read this before reading the register.** Every belief below is `unverified`, and the v1 backend
 > was **already built on them** — see `DEC-1` in [../5-backbone/DECISION-LOG.md](../5-backbone/DECISION-LOG.md)
@@ -38,17 +41,26 @@ Last changed: 2026-08-08 — extracted from the founding brief during the Busine
 
 ```
 ID: P2
-Belief: There is an unserved level of Indian community life between the apartment complex and the
-        city — the street, nagar or sector — and it is where daily needs are actually met.
-Why it matters: This is the founder's "extended home" thesis and it decides what a locality IS. Get
-        the level wrong and either MyGate already owns it, or it is too big to feel local.
+Belief: A locality is THE SMALLEST AREA THAT CONTAINS ENOUGH DAILY-NEED BUSINESSES AND ENOUGH ACTIVE
+        PEOPLE TO STAND ON ITS OWN — the founder's "extended home". This is a test, applied per place,
+        not a fixed administrative level.
+Why it matters: It decides what a locality IS, and therefore what every feed, every listing and every
+        provider service area is scoped to. Too small and the feed is empty; too large and it stops
+        feeling local. It is the unit the whole product is built on.
 Status: unverified
 Evidence strength: founder intuition
-Supporting evidence: — (the founder's trust-spectrum walkthrough, 2026-07-14, is reasoning not evidence)
+Supporting evidence: — (the trust-spectrum walkthrough of 2026-07-14 is reasoning, not evidence)
 Contradicting evidence: —
-Cheapest way to test: Ask 20 residents to name the boundary of "my area" unprompted, and see whether
-        the answers cluster at street, nagar, or town.
-Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
+Cheapest way to test: Ask 20 residents to describe the boundary of "my area" unprompted, WITHOUT
+        offering them options. Then check whether their answers match what the test predicts for that
+        place. If people describe something much smaller or much larger than "where I do my daily
+        errands", the test is wrong.
+Last changed: 2026-08-09 — REVISED by the founder. Previously stated as a fixed list of levels
+        ("street, nagar or sector"). He corrected it: the target also includes towns, and includes
+        cities and metros once divided into zones where real business activity happens at scale. So
+        the belief is a functional test, not a list of places. **P8 was retired into this belief** —
+        it said "neighbourhood must flex by city tier", which is not a separate guess but simply what
+        this test produces when applied in a small town, a mid-size city and a metro.
 ```
 
 ```
@@ -120,28 +132,75 @@ Belief: Viciniti's locality must sit ABOVE the single apartment complex, because
         already held by MyGate and NoBrokerHood.
 Why it matters: It rules out the easiest possible go-to-market — one society at a time — in favour of
         a harder one. That is an expensive constraint to be wrong about.
+        ⚠️ **This is a separate belief from P2 on purpose, because it is a different KIND of reason.**
+        P2's test asks what makes a community work. This asks where we can win. They can disagree: a
+        large gated township with 3,000 residents, its own shops and a clinic would PASS P2's test —
+        enough daily-need businesses, enough active people — and is still ruled out here, purely
+        because a competitor already occupies it. A competitive judgement is not a community-design
+        judgement, so it is tested separately.
 Status: unverified
 Evidence strength: founder intuition
 Supporting evidence: —
 Contradicting evidence: —
-Cheapest way to test: Try to seed one street-level locality and one single society in parallel and
-        compare how fast each reaches a feed that does not feel empty.
-Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
+Cheapest way to test: Seed one street-or-sector-level locality and one single large society in
+        parallel, and compare how fast each reaches a feed that does not feel empty. Separately, ask
+        10 residents of a MyGate-enabled society whether they would want a second app at all.
+Last changed: 2026-08-09 — clarified by the founder's correction: this stays separate from P2
+        because its justification is competitive, not functional.
 ```
 
 ```
 ID: P8
-Belief: "Neighbourhood" must flex by city tier — whole town in tier-3, zones in tier-2, radius or
-        neighbourhood in metros.
-Why it matters: It is why localities are admin-drawn in three shapes rather than one. Wrong, and
-        either small towns fragment into empty feeds or metros become unusably broad.
+Belief: "Neighbourhood" must flex by city tier — whole town in a small town, zones in a mid-size
+        city, radius or neighbourhood in a metro.
+Why it matters: —
+Status: RETIRED — merged into P2 on 2026-08-09
+Evidence strength: —
+Supporting evidence: —
+Contradicting evidence: —
+Cheapest way to test: —
+Last changed: 2026-08-09 — RETIRED, not disproved. This was never a separate guess. It is what P2's
+        test produces when applied in different places: the whole town in Tiruvannamalai, a zone in
+        Coimbatore, one sector in Bengaluru. Testing it would be testing a consequence rather than a
+        cause. The kept row is P2. (Guardrail 4 — a retired belief is marked, never deleted, so the
+        reasoning stays visible.)
+```
+
+```
+ID: P10
+Belief: THE MECHANISM — verification substitutes for familiarity. As a circle widens (family
+        WhatsApp group → society interest group → society app → town → city), two things fall
+        TOGETHER: how much people trust each other, and how personal they are willing to be. Talk
+        shifts from personal to general because people will not expose themselves to strangers.
+        Verification is intended to inject an ARTIFICIAL layer of trust into a wide circle — enough
+        that people will share at a level normally reserved for a much smaller one, without fearing
+        fraud or exposure.
+Why it matters: This is the engine under the whole product. Verification, the trust ladder, vouching,
+        gated reviews and the barring of providers from the feed all exist to serve it. If
+        verification does NOT buy back intimacy at a wider radius, then Viciniti is a
+        well-built directory with an expensive signup step, and P1, P5 and P9 largely fall with it.
 Status: unverified
 Evidence strength: founder intuition
 Supporting evidence: —
 Contradicting evidence: —
-Cheapest way to test: Run one tier-2 and one tier-3 pilot simultaneously and compare posts per active
-        member per week.
-Last changed: 2026-08-08 — extracted from the founding brief during the Business OS adoption.
+⚠️ The three ways this could be wrong — each needs separating in any test:
+        (a) **Trust in the PLATFORM is not trust in the PEOPLE.** A verified badge may convince
+            someone the platform is run honestly while leaving them no more willing to tell a
+            stranger their flat is empty next week. The founder's own phrasing was "trust the
+            platform better" — the product needs them to trust each OTHER.
+        (b) **The real limiter may be AUDIENCE SIZE, not trust.** Even among 2,000 people you fully
+            trusted, you would not post something personal — because it is 2,000 people. If size is
+            what drives talk from personal to general, verification cannot move it, and the fix is
+            smaller circles rather than stronger identity.
+        (c) **Verification may not be what generates trust in the first place.** Familiarity might —
+            repeatedly seeing the same names, recognising a face from the shops. If so, trust is a
+            function of TIME AND ACTIVITY, and a verification badge on day one buys nothing.
+Cheapest way to test: Show 20 residents two versions of the same neighbourhood post — one from
+        "Ramesh K." and one from "Ramesh K. ✓ verified resident, A-block" — and ask what they would
+        be willing to reply with, and what they would NOT say in either. **The gap between the two
+        answers is the entire value of verification.** If there is no gap, the engine does not run.
+Last changed: 2026-08-09 — stated by the founder during the belief review, in his own words. This
+        was NOT in the original brief; it is the reasoning that was underneath it all along.
 ```
 
 ```

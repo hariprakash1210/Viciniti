@@ -49,11 +49,24 @@ cohort.** Open since the founding interview. → [INBOX.md](../INBOX.md)
 
 ## Problem
 
-**For residents:** the locality level of Indian life has no digital home. The founder's own trust
-spectrum, recorded 2026-07-14, names the gap precisely — family WhatsApp carries near-total trust,
-society interest groups somewhat less, society apps like MyGate less again, and then there is an
-**empty level**: the street, nagar or sector. Above that sit town, city and metro, where trust is
-thin. That empty level is where daily needs are actually met, and nothing serves it.
+**For residents:** the locality level of Indian life has no digital home — and the founder's account
+of *why* is the sharpest thing in this charter.
+
+His **trust spectrum**, stated 2026-07-14 and refined 2026-08-09: as a circle widens — family
+WhatsApp group, society interest group, a society app like MyGate, then town, city, metro — **two
+things fall together.** How much people trust each other, and how personal they are willing to be.
+Talk turns from personal to general, because nobody exposes themselves to strangers.
+
+**Everything above the society app is empty**, and it does not stop at the street or the sector: it
+runs through towns, and through cities and metros once those are divided into zones where real
+business activity happens at scale. The unit is not an administrative label but a **test** — *the
+smallest area holding enough daily-need businesses and enough active people to stand on its own.*
+That is the "extended home", and it is where daily needs are actually met.
+
+**What Viciniti proposes to do about it** is P10, and it is the engine of the product: verification
+is an **artificial substitute for familiarity**, injected into a wide circle so that people will
+share at a level normally reserved for a much smaller one — without fearing fraud. If that
+substitution does not work, most of the rest does not either.
 
 **For providers:** discovery today means Justdial-style listings and commission marketplaces. An
 independent professional has no way to be found by nearby residents and judged on real local

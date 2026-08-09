@@ -15,6 +15,29 @@
 | [BRIEF_business_os_adoption.md](BRIEF_business_os_adoption.md) | **The request.** Written by a Central Governance session on the founder's instruction, asking this repository's agent for a plan to adopt the Business OS — and explicitly inviting it to argue back | Superseded by the adoption itself → [../CHANGELOG.md](../CHANGELOG.md) and [../TEMPLATE.md](../TEMPLATE.md) | 2026-08-08 |
 | [PLAN_business_os_adoption.md](PLAN_business_os_adoption.md) | **The answer.** The agent's plan, including its verdict that the feared risk in moving the backend folder did not exist, and the full mapping of every document to its destination | Superseded by execution → [../CHANGELOG.md](../CHANGELOG.md) · the decisions it proposed are now `DEC-1`…`DEC-5` in [../5-backbone/DECISION-LOG.md](../5-backbone/DECISION-LOG.md) · the findings are `UPSTREAM` rows in [../AGENT_FEEDBACK_LOG.md](../AGENT_FEEDBACK_LOG.md) | 2026-08-08 |
 
+## ⚠️ The founding brief contains things the founder does not recognise
+
+Found on 2026-08-09, when he read his own founding document back for the first time since July.
+
+**`BRD.md` §5 is not his writing.** It is *another agent's summary of him*, which he pasted in with
+the words *"essentially what I communicated with it."* It is therefore already one step away from his
+own words — and it has been treated as the source of truth ever since, including by the build.
+
+Reviewing it, he did not recognise three of the seven revenue items listed there:
+
+| Item in the brief | His response, 2026-08-09 |
+|---|---|
+| *"Paid provider verification"* | *"I can't recall if I said something like that"* |
+| *"Business-management subscriptions"*, listed separately from provider subscriptions | *"Aren't provider subscriptions tied to giving them business tools in exchange? I can't recall"* |
+| *"Paid tools for resident associations or community organisations"* | *"When did I mention about paid tools for resident association?"* |
+
+**None of the three were ever built** — checked directly against the backend on 2026-08-09. Nothing
+charges for verification; nothing exists for resident associations at all. So no work was wasted. But
+they sat in the founding document looking like intentions for a month.
+
+**Treat every line of §5 as `attributed, unconfirmed` rather than founder-stated** until he has read
+it through. Where §5 and something he has said directly ever disagree, **what he said directly wins.**
+
 ## Why the original is kept whole
 
 Guardrail 4 — never delete history. But there is a better reason than compliance.

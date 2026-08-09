@@ -53,7 +53,7 @@ measured · what would make us drop it. `—` means genuinely not recorded, neve
 | ID | Feature | Rests on | Evidence | Expected outcome | Success metric | Build | Evidence status |
 |---|---|---|---|---|---|---|---|
 | FEAT-1 | **Identity & trust ladder** — phone-OTP signup, 18+ declaration, consent capture, one home locality, tiers `member`→`vouched`→`resident_verified`, visible badge | P1, P9 | — | People trust what they read because they know who wrote it | — | ✅ live | 📄 claimed |
-| FEAT-2 | **Localities** — admin-authored in three shapes (society/locality/town), adjacency graph, per-post scope | P2, P7, P8 | — | "My area" matches how people actually think about where they live | — | ✅ live | 📄 claimed |
+| FEAT-2 | **Localities** — admin-authored in three shapes (society/locality/town), adjacency graph, per-post scope | P2, P7 | — | "My area" matches how people actually think about where they live | — | ✅ live | 📄 claimed |
 | FEAT-3 | **Community feed** — typed posts (update, help, ask a recommendation, safety, lost & found), scoped, with comments and reactions | P3 | desk research, [../1-insights/sources/RESEARCH.md](../1-insights/sources/RESEARCH.md) | Useful local information, not chatter | — | ✅ live | 📄 claimed |
 | FEAT-4 | **Events & polls** — event posts with RSVP, polls with 2–6 options, one vote per member | P3 | — | Community organising has somewhere to happen | — | ✅ live | 📄 claimed |
 | FEAT-5 | **Circles** — locality-scoped interest groups, open or private, creator is admin | P3 | — | Sub-interests do not flood the main feed | — | ✅ live | 📄 claimed |
@@ -66,7 +66,7 @@ measured · what would make us drop it. `—` means genuinely not recorded, neve
 | FEAT-12 | **Notifications** — in-app feed, per-category delivery modes, digest compiler | *(hygiene)* | — | The app does not become noise | — | ✅ live | n/a |
 | FEAT-13 | **Moderation & safety** — reports with a reason taxonomy including hate/discrimination and profiling, auto-hide at threshold, moderator queue, audited actions, **grievance register with 24h/15d SLAs** | P9 *(the grievance half is an IT Rules obligation)* | statutory | Harm is removable, and the law is met | — | ✅ live | 📄 claimed / obligation |
 | FEAT-14 | **Data protection** — consent registry, self-serve export, correction, deletion with 30-day grace then anonymise cascade, audit log, breach register, 18+ only | *(legal obligation)* | statutory — see [../8-obligations/OBLIGATIONS.md](../8-obligations/OBLIGATIONS.md) | Compliant from day one rather than retrofitted | — | ✅ live | obligation |
-| FEAT-15 | **Provider subscriptions** — plan states, manual admin activation, payment webhook stub. **Zero commission anywhere** | P4 | — | Revenue without taking a cut | — | 🟡 partial — no payment gateway chosen | 📄 claimed |
+| FEAT-15 | **Provider subscriptions** — plan states, manual admin activation, payment webhook stub. **Zero commission anywhere** | P4 | — | Revenue without taking a cut | — | 🛑 **see below** | 📄 claimed |
 | FEAT-16 | **Admin** — locality management, adjacency, verification approvals, provider verification, subscription activation, config, dashboard | *(hygiene)* | — | The platform can be operated | — | ✅ live | n/a |
 | FEAT-17 | **Platform hygiene** — database-table rate limiting, hashed one-time codes with attempt caps, purge tasks, workflow tests, seed data | *(hygiene)* | — | It does not fall over or get abused | — | ✅ live | n/a |
 
@@ -77,6 +77,26 @@ measured · what would make us drop it. `—` means genuinely not recorded, neve
 **Every single success-metric cell is empty.** That is not an oversight in the filing; it is the
 actual state of the venture. Nothing in `4-learning/` can measure any of this until the founder says
 what success looks like. → [../INBOX.md](../INBOX.md)
+
+### 🛑 FEAT-15 — the subscription currently buys the provider nothing
+
+Found on 2026-08-09 by reading the code rather than the design, during the belief review.
+
+**What exists:** plans (`basic`, `plus`), an admin command to switch one on, an expiry clock, a
+lifecycle task, and a `subscription_status` field returned on the provider's own profile.
+
+**What does not exist:** any consequence of paying. `providers_directory` — the endpoint residents
+actually search — **never reads the subscription field.** It ranks verified providers first, then by
+rating. A paying provider gets no better position, no priority placement, no extra capability, and no
+additional reach. The only visible difference is a badge on their own profile page.
+
+**So the venture has built a way to collect money and no reason for anyone to pay it.** The revenue
+model rests on P4 — *providers will pay a subscription for discovery* — and nothing currently
+delivers discovery in exchange for payment.
+
+This is a **design gap, not a bug**: it was never specified, so nothing is broken. It matters because
+P4 cannot be honestly tested until there is something to sell. Logged in
+[delivery/bugs_and_tech_debt.md](delivery/bugs_and_tech_debt.md).
 
 ## In delivery now
 
