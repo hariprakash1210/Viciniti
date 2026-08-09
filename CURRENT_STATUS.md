@@ -7,17 +7,28 @@
 > **📌 Source of truth** — **none. This is a VIEW.** Every row summarises a fact that lives somewhere else, and on any disagreement **the owning file wins.**
 > **🗓️ Last reviewed** — 2026-08-08
 
-**Refreshed:** `2026-08-08` · **by:** `W-2 (repository agent)`
+**Refreshed:** `2026-08-09` · **by:** `W-2 (repository agent)`
 
 ## The read — five lines, no scrolling
 
 | | | Where it lives |
 |---|---|---|
-| **Current focus** | ⚠️ *Drafted, awaiting the founder* — does the trust ladder actually work? | [priorities.md](0-control-tower/registers/priorities.md) |
-| **Blocked on** | 🛑 **No locality exists.** Nobody can finish signing up, so the app cannot be tested end to end | [verification_status.md](2-product/delivery/verification_status.md) |
-| **Waiting on the founder** | **11 items** — 2 blocking, 7 questions only he can answer, plus smaller ones | [INBOX.md](INBOX.md) |
-| **Next dated duty** | **2026-08-10 — Draftbit Pro expires** (2 days) | [filings_calendar.md](8-obligations/registers/filings_calendar.md) |
-| **Money position** | ⚠️ *Not recorded.* No figure for any subscription has been supplied, and none was estimated | [subscriptions.md](6-money/registers/subscriptions.md) |
+| **Current focus** | ⚠️ *Drafted, awaiting the founder* — does the trust ladder actually work? **The research now suggests a sharper version: does closeness, rather than verification, move people to share?** | [priorities.md](0-control-tower/registers/priorities.md) |
+| **Blocked on** | 🛑 **No locality exists**, and no platform administrator exists to create one. Nothing past the second screen has ever been exercised | [verification_status.md](2-product/delivery/verification_status.md) |
+| **Waiting on the founder** | **15 items** — 2 blocking the product, 4 strategic forks opened 2026-08-09, the rest facts only he holds | [INBOX.md](INBOX.md) |
+| **Next dated duty** | **2026-08-10 — Draftbit Pro expires (TOMORROW)** | [filings_calendar.md](8-obligations/registers/filings_calendar.md) |
+| **Money position** | ⚠️ *Not recorded.* No subscription figure supplied and none estimated. **Revenue side now modelled** at ₹150k–300k per mature locality/yr; **cost side not modelled at all** | [unit_economics.md](2-product/registers/unit_economics.md) |
+
+## ⚠️ The two things a returning session most needs to know
+
+**1. The mechanism changed on 2026-08-09.** Verification injects *identity*; the evidence
+(`CI-2`) says what moves sharing is **closeness**. The product must show proximity, tenure,
+commonality and familiarity — **every field already exists in the backend and none is displayed.**
+This is the highest-leverage change available and it is presentation-only.
+
+**2. `P11`, the connector paradox, is new and is the hardest problem here.** The person holding the
+local knowledge has the least need for the product; the person who needs it has nothing to give.
+It appears in no founding document, and the obvious fix — paying connectors — would destroy the moat.
 
 ## In flight
 
@@ -57,6 +68,10 @@ is a gap, not an absence of duties.
 
 | Done | What | Department | Where it landed |
 |---|---|---|---|
+| 2026-08-09 | **The locality simulation** — the venture reasoned out from scratch. Produced 4 segments, 5 problem hypotheses, the value-engine/frequency-engine framing, the per-locality economics, and **P11** | 1-insights, 2-product | [locality_simulation.md](2-product/discovery/locality_simulation.md) |
+| 2026-08-09 | **Desk research pass RR-2** — 22 findings. Three change the product; two are the strongest contradictions on record | 1-insights | [INSIGHTS.md](1-insights/INSIGHTS.md) |
+| 2026-08-09 | **Belief review with the founder** — P2 rewritten as a test, P8 retired into it, **P10 stated and then corrected into a 0–10 dial**, evidence attached to all | 0-control-tower | [BELIEFS.md](0-control-tower/BELIEFS.md) |
+| 2026-08-09 | **`BUG-1` confirmed by reading the code** — a paying provider receives nothing | 2-product | [bugs_and_tech_debt.md](2-product/delivery/bugs_and_tech_debt.md) |
 | 2026-08-08 | **Adopted the Business OS template v3.0 in place.** Backend moved and proven inert by identical dry-runs; the founding brief split into charter, beliefs and features; six decisions recorded; four findings raised upstream | all | [CHANGELOG.md](CHANGELOG.md) |
 | 2026-08-08 | First front end generated in Draftbit from a complete API contract | 2-product | [releases.md](2-product/logs/releases.md) |
 | 2026-08-08 | Verified the backend is live and healthy — and **found it has no localities** | 2-product | [verification_status.md](2-product/delivery/verification_status.md) |

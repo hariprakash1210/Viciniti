@@ -7,6 +7,62 @@
 > **📌 Source of truth** — canonical for session continuity.
 > **🗓️ Last reviewed** — 2026-08-08
 
+## 2026-08-09 · W-2 · Belief review, desk research, and the locality simulation
+
+**The most valuable day of the project so far, and none of it was code.**
+
+### What happened, in order
+
+1. **Belief review with the founder.** He read his founding brief back for the first time since July
+   and corrected it twice. **P2** stopped being a list of places and became a *test* — "the smallest
+   area with enough daily-need businesses and enough active people". **P8 was retired into it.** And
+   he stated **P10**, the mechanism, which had never been written down anywhere: sharing runs on a
+   **dial from 0 to 10**, the job is to *raise* it, and where a community lands is cultural.
+2. **Desk research pass (RR-2)** — the first research aimed at testing the thesis rather than
+   deciding what to build. **22 findings, `CI-1`…`CI-22`.**
+3. **The locality simulation** — [2-product/discovery/locality_simulation.md](2-product/discovery/locality_simulation.md).
+   Worked out from scratch, ignoring what was built, at the founder's request. This produced the
+   segments, the problems, the revenue analysis and **P11**.
+
+### The four things that matter most
+
+**The mechanism changed.** Verification injects *identity*. The evidence says what moves sharing is
+**closeness** (`CI-2` — audience size was *unassociated*). **The product must manufacture closeness,
+not confirm identity** — proximity, tenure, commonality, familiarity. Every field already exists in
+the backend and **none is displayed.** Highest-leverage change available.
+
+**Verification does not produce engagement.** Nextdoor: **105 million verified, 21 million weekly
+active.** Getting in and coming back are different problems and only the first is designed for.
+
+**P11 — the connector paradox**, and it is the hardest thing here. **The person holding the local
+knowledge has the least need for the product; the person who needs it has nothing to give.** Found by
+simulation, present in no founding document, and probably why Google Neighbourly died with ten
+million downloads.
+
+**The feed and the directory are not one product.** The **directory is the value engine** (high worth,
+once a month). The **feed is the frequency engine** (low worth, the only reason to open it on a day
+nothing is broken). Neither works alone.
+
+### Where things stopped
+
+Mid-conversation, on a question the founder has not yet answered:
+**does the business start with Meena (home-based micro-provider, monetisable at 40 households) or
+with Suresh (established tradesperson, converts only at density)?** They need opposite products.
+
+**Four new questions went into [INBOX.md](INBOX.md)** — that fork, what the connector gets, what funds
+months 1–12, and the unmodelled cost of taking one locality to maturity.
+
+### The next intended step
+
+**Front-end changes**, from [2-product/discovery/README.md](2-product/discovery/README.md) Part A —
+nine screen-level proposals, all doable without backend work. **A3 (show closeness) is the one that
+matters**; A1 (shorten signup) is the cheapest.
+
+⚠️ **Still true and still blocking everything:** **no locality exists in the live system**, and no
+platform administrator exists to create one. Nothing past the second screen has ever been exercised.
+
+---
+
 ## 2026-08-08 · W-2 (repository agent) · Business OS adoption + front-end kickoff
 
 **Read this first if you are picking this up.** Two things happened today, and the second matters more

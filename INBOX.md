@@ -63,6 +63,37 @@ Grouped by what happens if they stay unanswered. **Nothing here has been guessed
   drafted in [0-control-tower/CHARTER.md](0-control-tower/CHARTER.md) and marked as a draft.
 - **If unanswered:** the venture has no single question it is trying to answer.
 
+#### 2026-08-09 · 2-product · Does the business start with Meena or with Suresh?
+- **Proposal:** none — this is a strategic fork, not an agent's call.
+- **Why:** they need almost opposite products. **Meena** (home-based micro-provider) needs to be
+  findable and to look legitimate, and is monetisable at 40 households where a professional is not.
+  **Suresh** (established tradesperson) needs volume and a reason to leave Justdial, and converts only
+  at density. **Building for both at month 1 serves neither.** Full argument in
+  [2-product/discovery/locality_simulation.md](2-product/discovery/locality_simulation.md).
+- **If unanswered:** the front-end priorities cannot be ordered, because the two segments want
+  different first screens.
+
+#### 2026-08-09 · 0-control-tower · What does the connector get? (belief P11)
+- **Proposal:** three candidates, none decided — stop her repeating herself · visible status ·
+  give her the half of local knowledge she lacks.
+- **Why:** **P11, the connector paradox** — the person holding the local knowledge has the least need
+  for the product. If she never joins, reviews never exist and month 12 never arrives. ⚠️ **The
+  obvious fix — paying her per recommendation — would destroy the moat**, because paid
+  recommendations are advertising and India already distrusts reviews (CI-6).
+- **If unanswered:** the cold-start problem has no proposed solution at all.
+
+#### 2026-08-09 · 0-control-tower · What funds months 1 to 12 of the first locality?
+- **Why:** all revenue is on the supply side, and the supply side only pays at density. There is a
+  year of cost with no income, and it needs hand-built work — Nextdoor's co-founder was personally on
+  the phone with the first 25 neighbourhoods. **Meena shortens that window; she does not fund it.**
+- **If unanswered:** the pilot has no budget and no end date.
+
+#### 2026-08-09 · 2-product · The cost of taking one locality to month 12 is not modelled
+- **Why:** [2-product/registers/unit_economics.md](2-product/registers/unit_economics.md) now models
+  the revenue side (₹150,000–300,000 per mature locality per year) but **the cost side is empty.**
+  Until it exists there is no margin, only a price.
+- **If unanswered:** nobody can say whether this business works at all.
+
 #### 2026-08-09 · 0-control-tower · How far must the sharing dial move before P10 counts as true?
 - **Proposal:** none — **this number is a judgement only the founder can make.**
 - **Why:** P10 says trust raises neighbourhood sharing from roughly 0–2 up the 0–10 scale, and that

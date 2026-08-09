@@ -21,6 +21,39 @@ updated: 2026-07-14
 was adopted. **Every entry below is unchanged.** References inside them to old paths — `backend/xano/`,
 `BRD.md`, `ASSUMPTIONS.md` — were true when written; the map from old to new is in [../CHANGELOG.md](../CHANGELOG.md).*
 
+## 2026-08-09 — The strategy day: what the product actually is
+
+**No code touched.** The founder asked to set the existing build aside entirely and reason the
+product out from scratch. That produced more change than any build day so far.
+
+**The locality simulation** — [discovery/locality_simulation.md](discovery/locality_simulation.md).
+One 700-household catchment, four named residents, one week walked without the product and then twice
+with it (month 1 and month 12). It produced the segments, the problem hypotheses, the revenue
+analysis, and belief P11.
+
+**The framing that changed everything:** the feed and the directory are **not two products and
+neither is a byproduct.** The **directory is the value engine** — high worth, used about once a month.
+The **feed is the frequency engine** — low worth per use, and the only reason anyone opens the app on
+a day nothing is broken. **Without the feed the directory is a phone book you forget; without the
+directory the feed is a noticeboard you stop glancing at** — which is what Google Neighbourly was
+when it died with ten million downloads.
+
+**Product findings recorded:**
+- **`BUG-1` confirmed by reading the code**: a paying provider receives **nothing**. `providers_directory`
+  never reads the subscription field. The venture has a way to collect money and no reason to pay it.
+- **Business tools are the wrong second product.** Justdial, Sulekha and Urban Company all sell
+  *leads*; **not one sells software.** Providers pay for customers, not tools. This partly answers the
+  long-open Vicinity/ServicePilot question.
+- **Advertising is unsellable at one locality** — ~₹43,000/yr theoretical, and 500 users is not
+  inventory any advertiser buys. Full arithmetic in [registers/unit_economics.md](registers/unit_economics.md).
+- **`registers/unit_economics.md` now models the locality as the unit** — ₹150,000–300,000 per mature
+  locality per year, 35–120 localities for ₹1 crore. **The cost side is still empty**, which is the
+  most important gap in that file.
+
+**Twelve product proposals** in [discovery/README.md](discovery/README.md) — nine front-end (doable
+without backend work), three backend, three strategy. **A3, showing closeness rather than only
+verification, is the highest-leverage change available** and is presentation-only.
+
 ## 2026-08-08 — Business OS adoption + the front end begins
 
 Two pieces of work. **(1) Front end:** a complete API contract was compiled from the backend source

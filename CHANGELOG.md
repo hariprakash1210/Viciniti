@@ -8,6 +8,48 @@
 
 ## This venture's history
 
+### 2026-08-09 — The strategy day: beliefs corrected, thesis researched, product reasoned from scratch
+
+**No code changed. The largest change to the venture's thinking since it started.**
+
+**The founder corrected his own beliefs.** `P2` stopped being a list of places (street, nagar, sector)
+and became a **test** — *the smallest area with enough daily-need businesses and enough active people
+to stand on its own.* `P8` retired into it. And he stated **`P10`**, the mechanism, which had never
+been written down anywhere: sharing runs on a **dial from 0 to 10**, the job is to *raise* it, and
+where a community lands is cultural.
+
+**Research run RR-2 — 22 findings**, the first research aimed at testing the thesis rather than
+deciding what to build. Three change the product: **verification does not produce engagement**
+(Nextdoor: 105M verified, 21M weekly active) · **closeness, not audience size or verification, drives
+sharing** · **design intervention beat identity verification** (profiling down 75% where real names
+had failed). The strongest contradiction: **Google Neighbourly had ~10M downloads in India and was
+shut anyway.**
+
+**The locality simulation** — the venture reasoned out from scratch, ignoring what was built, at the
+founder's request. One 700-household catchment, four named residents, one week walked with and
+without the product. It produced:
+
+- **`1-insights/SEGMENTS.md`** — SEG-1…SEG-4, with the uncomfortable table showing that **those who
+  hold local knowledge have no need for the product and those who need it have nothing to give**
+- **`1-insights/PROBLEMS.md`** — PH-1…PH-5, all product-free, all `hypothesised`
+- **`0-control-tower/BELIEFS.md` P11 — the connector paradox**, found by simulation, in no founding
+  document, and on current thinking **the largest single risk to the venture**
+- **`2-product/registers/unit_economics.md`** — the **locality**, not the feature, established as the
+  unit of economics. ₹150k–300k per mature locality per year; 35–120 localities for ₹1 crore; **cost
+  side not modelled, which is the biggest gap in the file**
+- **`2-product/discovery/locality_simulation.md`** — the full argument
+
+**The framing that changed the product's shape:** the feed and the directory are **not two products
+and neither is a byproduct.** The directory is the **value engine** (high worth, once a month); the
+feed is the **frequency engine** (the only reason to open it on a day nothing is broken).
+
+**Found by reading the code:** `BUG-1` — a paying provider receives **nothing**; the directory never
+reads the subscription field. And the evidence says **business tools are the wrong second product** —
+every incumbent sells leads, none sells software.
+
+**Four strategic forks opened and none closed** — queued in `INBOX.md`, deliberately not written as
+decisions.
+
 ### 2026-08-08 — Adopted the Business OS template `v3.0`, in place
 
 The whole repository was restructured from a flat set of seven documents into the nine-department

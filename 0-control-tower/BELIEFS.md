@@ -9,10 +9,14 @@
 
 **Belief format:** see [../templates/belief.md](../templates/belief.md).
 **Evidence strength scale:** `founder intuition` → `desk research` → `user said` → `user did` → `measured at scale`. Only `user did` and above justifies building.
-**Next free label:** P11.
+**Next free label:** P12.
 
 > **P10 is the engine.** Most of the others describe *what* Viciniti is. P10 says *why it should
 > work at all* — and if it is wrong, several of the rest fall with it. Read it first.
+>
+> **P11 is the obstacle.** It is the newest and, on current thinking, the hardest problem the venture
+> has. It was found by simulation rather than by research, and it appears in none of the founding
+> documents.
 
 > ⚠️ **Read this before reading the register.**
 >
@@ -237,6 +241,43 @@ Last changed: 2026-08-09 — RETIRED, not disproved. This was never a separate g
         Coimbatore, one sector in Bengaluru. Testing it would be testing a consequence rather than a
         cause. The kept row is P2. (Guardrail 4 — a retired belief is marked, never deleted, so the
         reasoning stays visible.)
+```
+
+```
+ID: P11
+Belief: THE CONNECTOR PARADOX — in any locality, the supply of local knowledge and the demand for it
+        are INVERSELY CORRELATED. The person who knows which plumber turns up and which maid is
+        reliable (SEG-1, long-tenured, embedded) **has almost no need for a product that tells her.**
+        The person who needs it desperately (SEG-2, newly arrived) **has nothing to contribute.**
+        So every household that would make the product valuable has the weakest reason to join, and
+        every household that joins eagerly arrives empty-handed and makes it thinner.
+Why it matters: This is the cold-start problem stated precisely, and it is **structural, not a
+        marketing difficulty.** No amount of distribution fixes it — Google Neighbourly had ten
+        million downloads and died (CI-9). If the connector never joins, the reviews never exist, the
+        feed stays empty, and the newcomer leaves in week two. **Month 12 never arrives.**
+Status: unverified — and unlike the others, this one predicts a FAILURE MODE rather than an opportunity
+Evidence strength: founder intuition *(derived by simulation, 2026-08-09 — not from research)*
+Supporting evidence: **CI-9** — Google Neighbourly reached ~10 million downloads and still failed;
+        distribution was demonstrably not the constraint, which is consistent with the constraint
+        being contribution. **CI-1** — Nextdoor has 105 million verified users and 21 million weekly
+        active; the overwhelming majority joined and then contributed nothing. **CI-17** — reciprocity
+        is what makes people give, which implies the connector needs to *receive* something first.
+Contradicting evidence: — (none found, and none looked for; this belief post-dates the research pass)
+⚠️ **The dangerous corollary.** The obvious fix — pay the connector per recommendation — **would
+        destroy the moat.** The moment Lakshmi earns per recommendation, her recommendations become
+        advertising, and CI-6 says India already disbelieves reviews (56% distrust written reviews,
+        65% distrust ratings). **Being the one place that is not like that IS the product.** So the
+        incentive must be non-monetary, which is a much harder design problem.
+Three candidate answers, all unproven, none decided:
+        (a) **Stop her repeating herself** — 15 times a month is a chore; say it once
+        (b) **Visible status** — "helped 47 neighbours"; reputation is real currency in a locality
+        (c) **Give her the half she lacks** — she knows the plumbers, not that the tanker is late
+Cheapest way to test: Find 5 genuine connectors in one locality and ask them directly what they get
+        out of answering the same question fifteen times a month — and whether writing it down once
+        would be a relief or just more work. **One afternoon, and it tests the venture's hardest
+        problem.** Note this is also the group hardest to reach, which is itself part of the finding.
+Last changed: 2026-08-09 — created from the locality simulation. **Not present in any founding
+        document**, and on current thinking the largest single risk to the venture.
 ```
 
 ```

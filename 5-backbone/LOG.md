@@ -6,4 +6,6 @@
 
 | date | what changed | why |
 |---|---|---|
-| _—_ | | |
+| 2026-08-09 | **The `DEC-1` review began** — the structured re-derivation of the feature set that `DEC-1` names as its own reversal trigger | Belief review, then desk research, then the locality simulation. **No feature has yet been changed or dropped** — the review is at the belief stage, not the feature stage |
+| 2026-08-09 | Traceability wired up: `CI-1`…`CI-22` linked to `P1`…`P11`, `P1`…`P11` linked to `SEG-1`…`SEG-4` and `PH-1`…`PH-5`, and those to `FEAT-1`…`FEAT-17` | The chain now runs evidence → belief → segment → problem → feature in both directions. **This is the first time it has existed at all** — before today, features pointed at nothing |
+| 2026-08-09 | Nothing added to `DECISION-LOG.md`, deliberately | Four strategic forks were opened and **none was closed**. They are queued in `INBOX.md`, not recorded as decisions — an unmade decision is not a decision |
