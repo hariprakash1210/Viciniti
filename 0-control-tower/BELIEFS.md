@@ -168,39 +168,65 @@ Last changed: 2026-08-09 — RETIRED, not disproved. This was never a separate g
 
 ```
 ID: P10
-Belief: THE MECHANISM — verification substitutes for familiarity. As a circle widens (family
-        WhatsApp group → society interest group → society app → town → city), two things fall
-        TOGETHER: how much people trust each other, and how personal they are willing to be. Talk
-        shifts from personal to general because people will not expose themselves to strangers.
-        Verification is intended to inject an ARTIFICIAL layer of trust into a wide circle — enough
-        that people will share at a level normally reserved for a much smaller one, without fearing
-        fraud or exposure.
+Belief: THE MECHANISM — verification moves a community UP A SCALE of sharing; it does not flip a
+        switch. Picture a dial from 0 to 10, where 0 is purely general ("anyone know a good
+        electrician?") and 10 is deeply personal (what you tell close friends). WhatsApp proves the
+        dial exists inside ONE platform: a family group sits near the top, a 200-person purpose-built
+        group sits far lower — same app, different position, because the GROUP differs.
+        **Neighbourhood-level communication today sits at roughly 0–2.** Viciniti's job is to raise
+        it — to 6, or 8 — by infusing trust that the neighbourhood level does not naturally have.
+        **Never to 10, and 10 is not promised.**
+        **Where a community finally lands is CULTURAL, not technical.** One settles at 6, another at
+        8, according to how open that community naturally is. That is the community finding its own
+        level. The product's only job is to remove the barrier holding it ARTIFICIALLY low.
 Why it matters: This is the engine under the whole product. Verification, the trust ladder, vouching,
-        gated reviews and the barring of providers from the feed all exist to serve it. If
-        verification does NOT buy back intimacy at a wider radius, then Viciniti is a
-        well-built directory with an expensive signup step, and P1, P5 and P9 largely fall with it.
+        gated reviews and barring providers from the feed all exist to serve it. If trust does not
+        move the dial, Viciniti is a well-built directory with an expensive signup step, and P1, P5
+        and P9 largely fall with it.
 Status: unverified
 Evidence strength: founder intuition
 Supporting evidence: —
 Contradicting evidence: —
-⚠️ The three ways this could be wrong — each needs separating in any test:
-        (a) **Trust in the PLATFORM is not trust in the PEOPLE.** A verified badge may convince
-            someone the platform is run honestly while leaving them no more willing to tell a
-            stranger their flat is empty next week. The founder's own phrasing was "trust the
-            platform better" — the product needs them to trust each OTHER.
-        (b) **The real limiter may be AUDIENCE SIZE, not trust.** Even among 2,000 people you fully
-            trusted, you would not post something personal — because it is 2,000 people. If size is
-            what drives talk from personal to general, verification cannot move it, and the fix is
-            smaller circles rather than stronger identity.
-        (c) **Verification may not be what generates trust in the first place.** Familiarity might —
-            repeatedly seeing the same names, recognising a face from the shops. If so, trust is a
-            function of TIME AND ACTIVITY, and a verification badge on day one buys nothing.
-Cheapest way to test: Show 20 residents two versions of the same neighbourhood post — one from
-        "Ramesh K." and one from "Ramesh K. ✓ verified resident, A-block" — and ask what they would
-        be willing to reply with, and what they would NOT say in either. **The gap between the two
-        answers is the entire value of verification.** If there is no gap, the engine does not run.
-Last changed: 2026-08-09 — stated by the founder during the belief review, in his own words. This
-        was NOT in the original brief; it is the reasoning that was underneath it all along.
+
+⚠️ **THE THRESHOLD MUST BE SET BEFORE ANY RESEARCH — and only the founder can set it.**
+        The cultural-ceiling clause is true AND it is an escape hatch. If a pilot community moves
+        only from 2 to 3, that reads equally well as "they are a reserved community" or as "the
+        product did not work" — and with no number agreed in advance, every disappointing result can
+        be explained away as culture. **A belief that absorbs every outcome is not being tested, it
+        is being protected.** So: what minimum movement counts as this belief holding up? Written
+        afterwards, the answer will always be whatever we happened to get.
+        **Not recorded — queued in [../INBOX.md](../INBOX.md).**
+
+⚠️ Three ways this could still be wrong, each needing separating in any test:
+        (a) **Trust in the PLATFORM is not trust in the PEOPLE.** A badge may convince someone the
+            app is run honestly while leaving them no more willing to open up to a neighbour. The
+            founder's own phrasing was "trust the platform better" — the product needs them to trust
+            each OTHER.
+        (b) **Group SIZE may be doing the work, not trust.** Big groups sit low on the dial anyway —
+            WhatsApp shows exactly that. So is the neighbourhood at 2 because trust is missing, or
+            because 2,000 people is simply a lot of people? These are separable, and separating them
+            is the point of the test below.
+        (c) **Familiarity, not verification, may be what generates trust.** Seeing the same names
+            week after week; recognising a face from the shops. If so, trust is a function of TIME
+            AND ACTIVITY, and a badge on day one buys nothing.
+
+Cheapest way to test: **Compare two groups of the SAME SIZE but different familiarity.** An
+        established society WhatsApp group of ~200 people who know each other, against a
+        neighbourhood group of ~200 who do not. Score a week of messages in each on the 0–10 scale.
+        **If size alone drove the dial, both would sit at the same level.** Any gap is what
+        verification is trying to manufacture — measured before anything is built.
+        *(A weaker, faster version: show 20 residents the same post from "Ramesh K." and from
+        "Ramesh K. ✓ verified resident, A-block" and ask what they would reply. That measures what
+        people SAY they would do, which is worth much less than what they actually did.)*
+        **Repeat in two culturally different places** — the ceiling should differ, and that
+        difference is a prediction rather than a surprise.
+Last changed: 2026-08-09 — REVISED by the founder, same day it was created. The first version framed
+        this as a yes-or-no — does verification unlock personal sharing — and illustrated it with
+        "my flat is empty next week", which overstated the claim badly. He corrected it: he never
+        asked for the top of the dial. It is a RANGE, the movement matters rather than the
+        destination, and the ceiling is set by culture. This also absorbed objection (b): big groups
+        sitting low is expected, not contradictory, which turned a loose objection into a sharp,
+        testable comparison.
 ```
 
 ```

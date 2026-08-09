@@ -63,10 +63,20 @@ business activity happens at scale. The unit is not an administrative label but 
 smallest area holding enough daily-need businesses and enough active people to stand on its own.*
 That is the "extended home", and it is where daily needs are actually met.
 
-**What Viciniti proposes to do about it** is P10, and it is the engine of the product: verification
-is an **artificial substitute for familiarity**, injected into a wide circle so that people will
-share at a level normally reserved for a much smaller one — without fearing fraud. If that
-substitution does not work, most of the rest does not either.
+**What Viciniti proposes to do about it** is P10, the engine of the whole product — and it is a
+**dial, not a switch.**
+
+Picture sharing on a scale of 0 to 10: 0 is purely general (*"anyone know a good electrician?"*), 10
+is what you tell close friends. WhatsApp proves the dial exists inside a single platform — a family
+group sits near the top, a 200-person purpose-built group sits far lower. **Neighbourhood-level
+communication today sits at roughly 0–2.**
+
+Viciniti's job is to **raise it** — to 6, or 8 — by supplying trust the neighbourhood level does not
+naturally have. **Never to 10, and 10 is not promised.** Where a community finally settles is
+**cultural**: one lands at 6, another at 8, according to how open that community naturally is. The
+product's only job is to remove the barrier holding it artificially low.
+
+If trust does not move the dial, most of the rest of this venture does not work either.
 
 **For providers:** discovery today means Justdial-style listings and commission marketplaces. An
 independent professional has no way to be found by nearby residents and judged on real local

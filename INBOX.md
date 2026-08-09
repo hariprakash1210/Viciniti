@@ -63,6 +63,27 @@ Grouped by what happens if they stay unanswered. **Nothing here has been guessed
   drafted in [0-control-tower/CHARTER.md](0-control-tower/CHARTER.md) and marked as a draft.
 - **If unanswered:** the venture has no single question it is trying to answer.
 
+#### 2026-08-09 · 0-control-tower · How far must the sharing dial move before P10 counts as true?
+- **Proposal:** none — **this number is a judgement only the founder can make.**
+- **Why:** P10 says trust raises neighbourhood sharing from roughly 0–2 up the 0–10 scale, and that
+  where it lands is cultural. Both halves are true — **and together they are an escape hatch.** If a
+  pilot moves only from 2 to 3, that reads equally well as *"a reserved community"* or as *"the
+  product did not work"*, and with no number agreed beforehand every disappointing result can be
+  explained away as culture. **A belief that absorbs every outcome is not being tested, it is being
+  protected.**
+- **What is needed:** a minimum movement, decided **before** any research runs. For example
+  *"2 → 4 or better, or the thesis is in trouble."*
+- **If unanswered:** the central belief of the venture cannot be falsified, so researching it would
+  produce reassurance rather than information.
+
+#### 2026-08-09 · 2-product · What does a paid provider subscription actually buy?
+- **Proposal:** none. Three candidates, none chosen: priority position in the directory · more
+  service areas than a free provider · faster or higher-volume enquiry handling.
+- **Why:** the machinery to charge exists, but the directory residents search never reads the
+  subscription field — so paying changes nothing except a badge on the provider's own profile.
+- **If unanswered:** the belief that providers will pay for discovery cannot be tested, because there
+  is nothing to sell. Any test today would measure willingness to pay for a badge.
+
 #### 2026-08-08 · 0-control-tower · What does success look like?
 - **Why:** every success-metric cell in [2-product/PRODUCT.md](2-product/PRODUCT.md) is empty, and
   `4-learning/` has nothing to measure against. An agent must not invent this (guardrail 5).
