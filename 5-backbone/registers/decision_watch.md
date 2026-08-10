@@ -22,6 +22,7 @@ does not. Someone who has simply been having second thoughts does not get to rel
 
 | Decision | Made | Reversal conditions | Watcher | Last checked | Fired? |
 |---|---|---|---|---|---|
+| **DEC-7** — Meena-first; tradespeople sold to only at ~40% density | 2026-08-10 | The field afternoon finds <10 home earners, or none will list · Meenas generate no resident pull in the pilot's first months · months 1–12 funding proves impossible (re-opens Suresh-first) · tradespeople turn out to pay even at low density | the founder (field afternoon) + W-2 | 2026-08-10 | no — ⚠️ and its first step is blocked on naming the pilot locality |
 | **DEC-1** — the v1 feature set is provisional | 2026-08-08 | **The structured review after the front-end build.** Any of FEAT-1…FEAT-17 that the review contradicts changes, in both the front end and the backend. Also fires early if any of P1–P9 is contradicted by real evidence | the founder | 2026-08-08 | **no — but this is the one to watch.** It is the largest open risk in the venture |
 | **DEC-2** — adopt the Business OS in place | 2026-08-08 | Nothing foreseen. Reversal is one `git revert` | W-2 | 2026-08-08 | no |
 | **DEC-3** — the sandbox rule is deliberately duplicated | 2026-08-08 | The Xano CLI gaining a genuine cross-project mismatch warning, **or** the account gaining per-workspace sandboxes | W-2 | 2026-08-08 | no |

@@ -52,7 +52,7 @@ mirror can convert them into a table. **No content changed.**)*
 
 ## SEG-3 — The established tradesperson: already paying for leads, already unhappy
 
-- **Status:** active — the revenue, but not until density exists
+- **Status:** active — the revenue, **deliberately not sold to until ~40% density (`DEC-7`)**; may be listed and visible from day one
 - **Who they are:** Plumber, electrician, carpenter, AC technician, painter, pest control. Serves 3–6 localities. Already pays for discovery. Best work arrives by referral, which costs nothing and which they cannot influence or increase.
 - **Where to find them:** Hardware shops, existing directory listings, society notice boards, the contact list of every building caretaker in the catchment.
 - **Size (reachable):** ~55 per 700 households (modelled, uncounted).
@@ -63,7 +63,7 @@ mirror can convert them into a table. **No content changed.**)*
 
 ## SEG-4 — The home-based micro-provider: earning from her own kitchen, invisible to every platform
 
-- **Status:** active — proposed as the cold-start wedge, unevidenced
+- **Status:** **active beachhead — CHOSEN as the cold-start wedge (`DEC-7`, 2026-08-10).** Still unevidenced; the field afternoon is the gate before money is spent
 - **Who they are:** Tiffin and home food, home tuition, tailoring, baking, beautician at home, yoga, ironing, pickles and snacks, pet minding. Overwhelmingly **women working from home.** No shop, no signage, no listing anywhere. Every customer arrived by word of mouth.
 - **Where to find them:** They cannot be found from outside the locality — that is the definition of the problem. Only reachable through SEG-1, or by walking the locality.
 - **Size (reachable):** ~25–40 per 700 households (modelled, uncounted, and the shakiest number here).

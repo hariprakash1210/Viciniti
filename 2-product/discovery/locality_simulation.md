@@ -242,6 +242,8 @@ other plumbers.
 # Open, and put to the founder on 2026-08-09
 
 > **Does the business start with Meena or with Suresh?**
+> ✅ **Answered 2026-08-10: Meena first; Suresh sold to only at ~40% density — recorded as `DEC-7`**,
+> with the field afternoon as its gating first step. The reasoning below is kept as it was argued.
 
 They need almost opposite products. **Meena needs to be findable and to look legitimate. Suresh needs
 volume and a reason to leave Justdial.** Building for both at month 1 is how you serve neither.

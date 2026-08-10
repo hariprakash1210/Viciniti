@@ -63,16 +63,6 @@ Grouped by what happens if they stay unanswered. **Nothing here has been guessed
   drafted in [0-control-tower/CHARTER.md](0-control-tower/CHARTER.md) and marked as a draft.
 - **If unanswered:** the venture has no single question it is trying to answer.
 
-#### 2026-08-09 · 2-product · Does the business start with Meena or with Suresh?
-- **Proposal:** none — this is a strategic fork, not an agent's call.
-- **Why:** they need almost opposite products. **Meena** (home-based micro-provider) needs to be
-  findable and to look legitimate, and is monetisable at 40 households where a professional is not.
-  **Suresh** (established tradesperson) needs volume and a reason to leave Justdial, and converts only
-  at density. **Building for both at month 1 serves neither.** Full argument in
-  [2-product/discovery/locality_simulation.md](2-product/discovery/locality_simulation.md).
-- **If unanswered:** the front-end priorities cannot be ordered, because the two segments want
-  different first screens.
-
 #### 2026-08-09 · 0-control-tower · What does the connector get? (belief P11)
 - **Proposal:** three candidates, none decided — stop her repeating herself · visible status ·
   give her the half of local knowledge she lacks.
@@ -157,6 +147,7 @@ Grouped by what happens if they stay unanswered. **Nothing here has been guessed
 
 *Cleared items move here with the decision taken — never deleted.*
 
+#### 2026-08-10 · Does the business start with Meena or with Suresh? → **Meena first, Suresh sold to only at ~40% density** — recorded as `DEC-7` (the decision fixing the cold-start wedge), with the field afternoon as its gating first step
 #### 2026-08-08 · Adopt the Business OS template in place → **approved**, recorded as `DEC-2`
 #### 2026-08-08 · Read-only access to `../business-os-template/` → **approved**
 #### 2026-08-08 · Record the v1 feature set as one provisional decision → **approved**, recorded as `DEC-1`

@@ -7,6 +7,42 @@
 > **📌 Source of truth** — canonical for session continuity.
 > **🗓️ Last reviewed** — 2026-08-08
 
+## 2026-08-10 · W-2 · The Sheets mirror, and the first strategic fork closed
+
+### What happened
+
+1. **The Google Sheets mirror now exists** — `Viciniti - Business OS` in Drive, 114 spreadsheets,
+   one per markdown file, tree shaped like the repo. Every record file renders as a real sortable
+   table; cross-linking is 59 IDs / 134 clickable cells. Each sheet has a **Founder notes** tab the
+   sync never overwrites — that is the founder's write-back channel, and it must be checked each session.
+2. **Two template faults found doing it**, both raised upstream: the `templates/*.md` record forms
+   prescribe fenced blocks that `tools/sheets_records.py` cannot read (eight spreadsheets came out
+   silently EMPTY until the four content-bearing files were reformatted to headings + bullets — no
+   content changed), and `sheets_sync.py --dry-run` 404s on any venture whose mirror does not exist yet.
+3. **Template `v3.1` absorbed** — "when files move, tell whoever links to them." It was written about
+   this venture's own adoption. The old-path → new-path table is in [CHANGELOG.md](CHANGELOG.md) and
+   ⚠️ **still needs handing to whoever maintains the Central Governance links.**
+4. **`DEC-7` — the founder chose the cold-start strategy: Meena-first.** Home-based micro-providers
+   plus residents seed the first locality; established tradespeople may be listed but are **not sold
+   to** until ~40% density. First step: a field afternoon — which is **blocked on naming the pilot
+   locality**, still open from the founding interview.
+
+### Where things stopped
+
+Mid-flow, at **step 4 of the strategy walk-through**: the product in one sentence, under the
+Meena-first decision — put to the founder for reaction. **Step 5** (hold that sentence against the
+17 built features and the 38 generated screens → the concrete change list for Draftbit and the
+backend) is next after it.
+
+### Do not lose these
+
+- **Three strategic forks still open:** the connector's incentive (P11) · what funds months 1–12 ·
+  the unmodelled cost of one locality.
+- **Still blocking everything:** no locality exists in the live backend, and no platform admin exists.
+- The Draftbit Pro expiry date (2026-08-10) has now **arrived** — the founder's tier decision is due.
+
+---
+
 ## 2026-08-09 · W-2 · Belief review, desk research, and the locality simulation
 
 **The most valuable day of the project so far, and none of it was code.**

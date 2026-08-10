@@ -7,7 +7,7 @@
 > **📌 Source of truth** — canonical for decisions; append-only, never rewritten.
 > **🗓️ Last reviewed** — 2026-08-10
 
-**Next free label:** DEC-7.
+**Next free label:** DEC-8.
 **Record format:** ⚠️ **not** [../templates/decision.md](../templates/decision.md) — that template prescribes a fenced code block, which the Sheets converter cannot read. Use the heading-and-bullet shape below. Raised upstream in [../AGENT_FEEDBACK_LOG.md](../AGENT_FEEDBACK_LOG.md).
 
 *Note on numbering: `DEC-1`…`DEC-5` were recorded on 2026-08-08; `DEC-6` is a retrospective record of
@@ -18,6 +18,20 @@ of why this repository was restructured.*
 mirror can convert them into a table. **No content changed.**)*
 
 ---
+
+## DEC-7 — The first locality is built Meena-first; tradespeople are sold to only at density
+
+- **Decision:** The cold-start wedge is **SEG-4 (home-based micro-providers) plus residents.** Established tradespeople (SEG-3) may be *listed* and *visible* from day one, but they are **not SOLD to** until the pilot locality reaches roughly **280 of 700 households (~40%)** — the modelled density at which visibility becomes a promise the product can actually keep. *(That 40% threshold comes from [../2-product/registers/unit_economics.md](../2-product/registers/unit_economics.md) and is itself modelled, not evidenced.)*
+- **Date:** 2026-08-10
+- **Options considered:** (a) Meena first, Suresh at density (chosen) · (b) Suresh first — sell listings from day one, the way Justdial itself grew · (c) Meena only, revisit Suresh later with no trigger · (d) stay uncommitted until a field afternoon produced data
+- **Reason chosen:** (a) serves the only segment monetisable at low density, and every Meena recruited is also a *resident* — she adds density and her listing is feed content, so the wedge feeds the frequency engine instead of competing with it. (b) was rejected because charging ₹6,000 for an audience of 40 households collapses at renewal and poisons the trades network the product most needs — Suresh leaves *and tells the other plumbers*. (c) was rejected because it leaves the best-evidenced payer in the venture (already paying ₹6,000–50,000/yr elsewhere, CI-4) unserved indefinitely with no wake-up condition. (d) was rejected **as a posture but absorbed as this decision's first step** — the field afternoon happens before any money is spent.
+- **Evidence relied on:** CI-4 (providers already pay for discovery, at published prices) · CI-5 (they resent commission enough to have protested nationwide) · CI-15 (density beats size; the first neighbourhoods are built by hand) · the locality simulation ([../2-product/discovery/locality_simulation.md](../2-product/discovery/locality_simulation.md)). ⚠️ **PH-5 — the guess that home earners will pay to be found — has ZERO evidence behind it.** This decision consciously builds on the least-evidenced problem in the file, which is why the field afternoon is a condition, not a nicety.
+- **First step, before money is spent:** one field afternoon in the candidate locality — count the home earners, ask 5 connectors what they get from recommending, ask 10 tradespeople what they pay Justdial and what they would switch for. ⚠️ **This requires naming the candidate locality, which is itself still open** (pilot geography, unanswered since the founding interview).
+- **What would make us reverse this:** the field afternoon finds fewer than ~10 home earners in the locality, or none will list even free · Meenas list but generate no resident pull in the pilot's first months (the feed stays empty) · funding months 1–12 proves impossible, which re-opens (b) despite its risk · or evidence emerges that tradespeople would pay for locality-exclusive visibility even at low density, which would justify selling earlier.
+- **Watched by:** [registers/decision_watch.md](registers/decision_watch.md)
+- **Consequence for open work:** the question *"what does a paid plan actually buy?"* (`BUG-1`) must now be answered **for the Meena tier first**, and the front-end priorities in [../2-product/discovery/README.md](../2-product/discovery/README.md) can now be ordered.
+- **Links:** SEG-3 · SEG-4 · PH-2 · PH-5 · P4 · P11 · DEC-1
+- **Status:** live
 
 ## DEC-1 — The v1 feature set is PROVISIONAL
 

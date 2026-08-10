@@ -7,7 +7,7 @@
 > **📌 Source of truth** — **none. This is a VIEW.** Every row summarises a fact that lives somewhere else, and on any disagreement **the owning file wins.**
 > **🗓️ Last reviewed** — 2026-08-08
 
-**Refreshed:** `2026-08-09` · **by:** `W-2 (repository agent)`
+**Refreshed:** `2026-08-10` · **by:** `W-2 (repository agent)`
 
 ## The read — five lines, no scrolling
 
@@ -15,7 +15,7 @@
 |---|---|---|
 | **Current focus** | ⚠️ *Drafted, awaiting the founder* — does the trust ladder actually work? **The research now suggests a sharper version: does closeness, rather than verification, move people to share?** | [priorities.md](0-control-tower/registers/priorities.md) |
 | **Blocked on** | 🛑 **No locality exists**, and no platform administrator exists to create one. Nothing past the second screen has ever been exercised | [verification_status.md](2-product/delivery/verification_status.md) |
-| **Waiting on the founder** | **15 items** — 2 blocking the product, 4 strategic forks opened 2026-08-09, the rest facts only he holds | [INBOX.md](INBOX.md) |
+| **Waiting on the founder** | **14 items** — 2 blocking the product, 3 strategic forks still open (the connector's incentive · months 1–12 funding · the locality cost model), the rest facts only he holds | [INBOX.md](INBOX.md) |
 | **Next dated duty** | **2026-08-10 — Draftbit Pro expires (TOMORROW)** | [filings_calendar.md](8-obligations/registers/filings_calendar.md) |
 | **Money position** | ⚠️ *Not recorded.* No subscription figure supplied and none estimated. **Revenue side now modelled** at ₹150k–300k per mature locality/yr; **cost side not modelled at all** | [unit_economics.md](2-product/registers/unit_economics.md) |
 
@@ -38,6 +38,7 @@ It appears in no founding document, and the obvious fix — paying connectors �
 | Item | Department | Status | Priority | Next action | Owner | Where it lives |
 |---|---|---|---|---|---|---|
 | **Create localities so signup can complete** | 2-product | 🛑 blocked | **Critical** | Add 2–3 rows to the `locality` table in the Xano dashboard. Needs the founder — it writes to live data, and there is no platform-admin account yet | founder | [INBOX.md](INBOX.md) |
+| **The field afternoon** — count home earners, ask 5 connectors, ask 10 tradespeople in the candidate locality | 1-insights | 🛑 blocked | **Critical** | First step of `DEC-7` (the Meena-first decision), and the first real user contact of the venture. ⚠️ Blocked on **naming the pilot locality** — open since the founding interview | founder | `DEC-7` |
 | Refine the front end in Draftbit | 2-product | 🔄 in progress | **Critical** | Founder's own work, inside Draftbit. The paid window closes on the 10th | founder | [PRODUCT.md](2-product/PRODUCT.md) |
 | Decide what happens to Draftbit after the 10th | 6-money | ⏸ waiting | **Critical** | Choose the replacement tier. The exported code is a complete standalone project, so this is not a lock-in | founder | [subscriptions.md](6-money/registers/subscriptions.md) |
 | Choose an SMS provider | 2-product | 🔲 open | Important | A spending decision. Nothing real can launch without it | founder | [stack.md](2-product/registers/stack.md) |
@@ -68,6 +69,8 @@ is a gap, not an absence of duties.
 
 | Done | What | Department | Where it landed |
 |---|---|---|---|
+| 2026-08-10 | **`DEC-7` — the cold-start strategy chosen**: Meena-first; tradespeople sold to only at ~40% density | 5-backbone | [DECISION-LOG.md](5-backbone/DECISION-LOG.md) |
+| 2026-08-10 | **The Google Sheets mirror built** — 114 spreadsheets, one per file; record files render as real tables (59 IDs, 134 linked cells); two template faults found and raised upstream; template v3.1 absorbed | all | [CHANGELOG.md](CHANGELOG.md) |
 | 2026-08-09 | **The locality simulation** — the venture reasoned out from scratch. Produced 4 segments, 5 problem hypotheses, the value-engine/frequency-engine framing, the per-locality economics, and **P11** | 1-insights, 2-product | [locality_simulation.md](2-product/discovery/locality_simulation.md) |
 | 2026-08-09 | **Desk research pass RR-2** — 22 findings. Three change the product; two are the strongest contradictions on record | 1-insights | [INSIGHTS.md](1-insights/INSIGHTS.md) |
 | 2026-08-09 | **Belief review with the founder** — P2 rewritten as a test, P8 retired into it, **P10 stated and then corrected into a 0–10 dial**, evidence attached to all | 0-control-tower | [BELIEFS.md](0-control-tower/BELIEFS.md) |
