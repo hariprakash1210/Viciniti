@@ -106,6 +106,30 @@ which is the same problem. The absorption table's last row is the only honest an
 
 ---
 
+## ⚠️ When files MOVE, tell whoever links to them
+
+**A restructure inside this repository breaks links outside it, and nothing here can see that.**
+
+This venture's integrity check walks *this* repository. It cannot know that a registry, a status
+board or a handoff somewhere else points at a path that just changed. **Those links break silently
+and stay broken until somebody happens to look.**
+
+It has already happened once: a venture adopted this structure and moved five files. **Seven links in
+the repository that tracks it sat broken for days.** They were found by luck, not by any check.
+
+**So: any change that moves or renames a file ends with one more step — say what moved.**
+
+| Moved | To |
+|---|---|
+| `OLD/path.md` | `NEW/path.md` |
+
+Hand that table to whoever maintains links into this repository — the founder will know who. It costs
+a minute at the moment the knowledge exists, and it is the only cheap time to do it: afterwards, the
+information lives only in `git log`.
+
+**This applies to the whole first adoption**, not just later changes. Adopting this structure moves
+almost everything, so the list will be long and it matters most.
+
 ## The rule this playbook exists to enforce
 
 **The Business OS is never finished.** No part of it is protected from improvement, and "that is how

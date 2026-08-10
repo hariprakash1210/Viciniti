@@ -8,6 +8,44 @@
 
 ## This venture's history
 
+### 2026-08-10 — The Google Sheets mirror, and two faults it exposed
+
+**The mirror now exists:** `Viciniti - Business OS` in Drive, **114 spreadsheets**, one per markdown
+file, in a folder tree shaped like the repo. Built with `tools/sheets_sync.py`.
+
+**Fault 1 — the template's record templates produce files its own converter cannot read, silently.**
+`templates/belief.md`, `decision.md`, `segment.md` and `problem.md` all prescribe a **fenced code
+block**; `tools/sheets_records.py` only reads **headings with bold bullet fields.** And because a
+record file *skips* the generic writer, an unreadable file produces **no tabs at all.** Eight
+spreadsheets came out empty, including `BELIEFS` and `DECISION-LOG`. Fixed here by reformatting
+`BELIEFS`, `SEGMENTS`, `PROBLEMS` and `DECISION-LOG` to headings and bullets — **no content changed** —
+and raised upstream with three suggested fixes.
+
+**Fault 2 — `sheets_sync.py --dry-run` is broken for any venture whose mirror does not yet exist.**
+In preview mode it fabricates folder ids (`"DRY:" + name`) and then queries Drive with them. Real runs
+are unaffected. Invisible on an existing mirror, which is why every *new* venture will hit it.
+
+**Absorbed template `v3.1`** — *"when files move, tell whoever links to them."* Both playbooks copied
+in. **v3.1 was written about this venture**: its note describes a venture that adopted the structure,
+moved five files, and left seven links broken elsewhere for days. This venture moved exactly five
+markdown files on 2026-08-08 and told nobody.
+
+#### ⚠️ Files that MOVED on 2026-08-08 — hand this to whoever maintains links into this repo
+
+*(Step 22 of `venture_setup.md`, added by v3.1. It was missed at the time.)*
+
+| Old path | New path |
+|---|---|
+| `RESEARCH.md` | `1-insights/sources/RESEARCH.md` |
+| `BUILD_LOG.md` | `2-product/LOG.md` |
+| `DESIGN.md` | `2-product/delivery/architecture/DESIGN.md` |
+| `ASSUMPTIONS.md` | `5-backbone/assumptions.md` |
+| `BRD.md` | `legacy/BRD.md` |
+| `backend/xano/**` *(163 files)* | `2-product/delivery/backend/xano/**` |
+
+**Everything else kept its path.** `README.md`, `CLAUDE.md` and `profile.yaml` did not move —
+`profile.yaml` must stay at the root because the Xano CLI finds it by walking up the tree.
+
 ### 2026-08-09 — The strategy day: beliefs corrected, thesis researched, product reasoned from scratch
 
 **No code changed. The largest change to the venture's thinking since it started.**

@@ -19,7 +19,7 @@ same shape. This file is what prevents that.
 
 | Field | Value |
 |---|---|
-| Template version | `v3.0` |
+| Template version | `v3.0` *(born from; now current to `v3.1` — see the absorption table below)* |
 | Template commit | `411f79daceb791889c2d268e4d9269858d3b6122` |
 | Copied on | 2026-08-07 *(commit date; adopted here 2026-08-08)* |
 | Copied by | Viciniti session agent, on the founder's instruction |
@@ -48,6 +48,7 @@ declined with a reason. A change that is neither is the drift this file exists t
 
 | Template version | What changed | Absorbed on | Applied by | Notes / deviations |
 |---|---|---|---|---|
+| **v3.1** | **When files move, tell whoever links to them.** Adds a closing step to `template_change.md` and step 22 to `venture_setup.md` | 2026-08-10 | W-2 | **Absorbed, and it was written about this venture.** v3.1's own note says *"a venture adopted this structure and moved five files; seven links in the repository that tracks it sat broken for days."* This venture moved exactly five markdown files on 2026-08-08 and told nobody. Both playbooks copied in wholesale; the missing old-path → new-path table is now in [CHANGELOG.md](CHANGELOG.md) |
 | `v3.0` | born from this version | 2026-08-08 | session agent | Adopted in place per `DEC-2`, not copied to a new folder |
 
 **Declining is allowed and must be recorded.** A venture may have a genuine reason not to take a
@@ -102,6 +103,7 @@ Against `playbooks/venture_setup.md`. **Steps marked ⏸ are genuinely outstandi
 | 19 · people roster | 2026-08-08 | agent | Founder, this agent, the Draftbit agent — all at L1 |
 | 20 · first HANDOFF entry | 2026-08-08 | agent | [HANDOFF.md](HANDOFF.md) |
 | 21 · fill `CURRENT_STATUS.md` | 2026-08-08 | agent | [CURRENT_STATUS.md](CURRENT_STATUS.md) |
+| 22 · hand over the moved-file list | 2026-08-10 | agent | **Was missed on 2026-08-08 and caused the breakage that produced template `v3.1`.** The old-path → new-path table is now in [CHANGELOG.md](CHANGELOG.md) — ⚠️ **still needs handing to whoever maintains the Central Governance links** |
 
 ## Why this matters more as things grow
 

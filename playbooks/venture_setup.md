@@ -40,6 +40,7 @@ it months later, at the worst moment.
 | 19 | **Open `7-people/registers/roster.md`** with the founder and every agent, each at L1 | everyone's limits are written before they act | founder confirms |
 | 20 | Write the first `HANDOFF.md` entry | the next session can resume | — |
 | 21 | **Fill in `CURRENT_STATUS.md`** — the focus line, anything already in flight, the dated duties from step 16, and a date stamp | the founder has one page that answers "where are we?" from day one | — |
+| 22 | **If this venture was adopted from an existing repo, hand the founder a list of every file that MOVED** — old path → new path | links from outside this repo can be repointed before they rot. Nothing inside here can detect them | — |
 
 ## Why steps 15–19 are on the birth checklist and not "later"
 
