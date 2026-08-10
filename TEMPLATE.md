@@ -61,7 +61,8 @@ instance quietly stops being an instance.
 |---|---|---|---|
 | 1 | Folder is `PRJ-02_viciniti`, not `viciniti-os` | Adopted in place; renaming would break the existing GitHub remote and history (`DEC-2`) | Yes — part of the adoption-vs-birth finding |
 | 2 | The sandbox guardrail is written in two places | Its failure mode is destroying another project's data, silently (`DEC-3`) | Yes |
-| 3 | `2-product/PRODUCT.md` records features as table rows, not template blocks | Seventeen mostly-empty blocks would be unreadable | Yes |
+| 3 | **All record files use headings and bold bullets, not the fenced blocks the `templates/` files prescribe** | The templates' fenced form **cannot be read by `tools/sheets_records.py`**, and a record file that fails to parse gets **no tabs written at all** — eight spreadsheets came out empty before this was found. `SHEETS.md`'s own worked example describes the heading form, so the `templates/` files are the ones that are wrong | **Yes** — with three suggested fixes |
+| 3b | `2-product/PRODUCT.md` briefly held its features as one table (2026-08-08 → 2026-08-10) | Reverted to one record per feature on 2026-08-10 for the reason above. **The conversion was a net gain**: each feature acquired a `Solves` link to a `PH-##`, which had been impossible while `PROBLEMS.md` did not exist | — |
 | 4 | The backend keeps Xano's own folder layout inside `delivery/backend/xano/` | `2-product/delivery/README.md` explicitly instructs this where external tooling owns the layout — so it is compliance, not deviation | No — the template already allows it |
 
 ## The standing rule — structure is always improvable
